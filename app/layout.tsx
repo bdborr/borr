@@ -19,6 +19,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   verification: {
     google: "jvbaQFrGQl2YCuU561vtfKLJ07eIfZ5dwYRYlNdeqUk",
+    other: {
+      "msvalidate.01": "7159045881798D2998307758DA66EA99",
+    },
   },
   title: {
     default: "BORR — Bangladesh Open Research Repository",
