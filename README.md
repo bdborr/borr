@@ -2,7 +2,12 @@
 
 **"Research for a Better Bangladesh."**
 
-BORR is an open-source, metadata-only repository indexing research papers by Bangladeshi authors, institutions, or about Bangladesh. It functions like Google Scholar scoped to Bangladesh, aiming to centralize and make discoverable the nation's research output.
+- **Live Repository:** [borrbd.org](https://borrbd.org/)
+- **2026 Research Statistics:** [borrbd.org/stats](https://borrbd.org/stats)
+- **Bangladeshi Universities & Institutes (45 Hubs):** [borrbd.org/institutions](https://borrbd.org/institutions)
+- **Bangladesh Research Topics (20 Hubs):** [borrbd.org/topics](https://borrbd.org/topics)
+
+BORR is an open-source, metadata-only repository indexing 470,000+ research papers by Bangladeshi authors, institutions, or about Bangladesh. It functions like Google Scholar scoped to Bangladesh, aiming to centralize and make discoverable the nation's research output.
 
 ## Features
 - **Centralized Search**: Search by title, author, institution, and keyword across all Bangladeshi research.
