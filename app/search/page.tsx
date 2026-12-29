@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { isTursoDatabaseConfigured, searchLocalPapers, type LocalPaperRow } from "@/lib/turso-papers";
 import { Search as SearchIcon, X } from "lucide-react";
 import PaperCard from "@/components/PaperCard";
-import MobileFilterToggle from "@/components/MobileFilterToggle";
-import { TOP_FIELDS } from "@/lib/fields";
+import PaperSearchForm from "@/components/PaperSearchForm";
+import { TOP_FIELDS, PAPER_TYPES } from "@/lib/fields";
 
 // Rendered per-request (reads searchParams), but NOT force-dynamic: that emitted
 // `no-store` and defeated the CDN cache configured in vercel.json. Without it, the
@@ -11,12 +11,11 @@ import { TOP_FIELDS } from "@/lib/fields";
 // query are served from the CDN instead of re-scanning Turso.
 export const revalidate = 600;
 
-const PAPER_TYPES = new Set(["Journal Article", "Review", "Conference", "Preprint", "Thesis", "Book Chapter", "Other"]);
 const SORTS = new Set(["relevance", "newest", "cited"]);
 const TOP_FIELDS_SET = new Set<string>(TOP_FIELDS);
 
 function cleanParam(value: string | undefined, maxLength: number): string {
-  return (value || "").normalize("NFKC").trim().slice(0, maxLength);
+  return (typeof value === "string" ? value : "").normalize("NFKC").trim().slice(0, maxLength);
 }
 
 export async function generateMetadata({
@@ -84,11 +83,13 @@ export default async function SearchPage({
   const page = Math.min(requestedPage, 20);
   const requestedField = cleanParam(resolvedSearchParams.field, 80);
   const filterField = TOP_FIELDS_SET.has(requestedField) ? requestedField : "";
-  const filterYear = cleanParam(resolvedSearchParams.year, 4);
-  const filterYearFrom = cleanParam(resolvedSearchParams.yearFrom, 4);
-  const filterYearTo = cleanParam(resolvedSearchParams.yearTo, 4);
+  const filterYearFrom = cleanParam(resolvedSearchParams.yearFrom, 10);
+  const filterYearTo = cleanParam(resolvedSearchParams.yearTo, 10);
+  const filterYear = filterYearFrom || filterYearTo ? "" : cleanParam(resolvedSearchParams.year, 10);
+  const invalidYears = [filterYear, filterYearFrom, filterYearTo].some(y => y && (!/^\d{4}$/.test(y) || Number(y) < 1000 || Number(y) > 2100))
+    || Boolean(filterYearFrom && filterYearTo && filterYearFrom > filterYearTo);
   const requestedType = cleanParam(resolvedSearchParams.type, 32);
-  const filterType = PAPER_TYPES.has(requestedType) ? requestedType : "";
+  const filterType = PAPER_TYPES.includes(requestedType) ? requestedType : "";
   const requestedAccess = cleanParam(resolvedSearchParams.access, 24);
   const filterAccess = requestedAccess === "Open Access" ? requestedAccess : "";
   const filterInstitution = cleanParam(resolvedSearchParams.institution, 100);
@@ -110,7 +111,7 @@ export default async function SearchPage({
   const hasSearchIntent = queryIsValid || hasSafeStandaloneFilter;
   // A naked /search page is UI-only. It must never browse/query Turso merely
   // because Next.js, a browser, or a crawler requested the route.
-  const canQueryDatabase = searchEnabled && hasSearchIntent && !queryIsTooShort && !filterNeedsTextQuery;
+  const canQueryDatabase = searchEnabled && !invalidYears && hasSearchIntent && !queryIsTooShort && !filterNeedsTextQuery;
 
   if (isTursoDatabaseConfigured && canQueryDatabase) {
     try {
@@ -162,12 +163,6 @@ export default async function SearchPage({
 
   const currentQs = buildQs({});
 
-  const sortOptions = [
-    ...(query ? [{ value: "relevance", label: "Sort by relevance" }] : []),
-    { value: "newest", label: "Sort by date" },
-    { value: "cited", label: "Sort by citations" },
-  ];
-
   const activeFilters: { label: string; clear: Record<string, string> }[] = [];
   if (filterField) activeFilters.push({ label: `Field: ${filterField}`, clear: { field: "", page: "1" } });
   if (filterInstitution) activeFilters.push({ label: `Affiliation: ${filterInstitution}`, clear: { institution: "", page: "1" } });
@@ -187,96 +182,21 @@ export default async function SearchPage({
   const totalPagesLabel = countMode === "exact" ? totalPages.toLocaleString() : countMode === "estimated" ? `~${totalPages.toLocaleString()}` : `${totalPages.toLocaleString()}+`;
   const hasPrevPage = page > 1;
 
-  const inputClasses = "w-full px-3 py-2 border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 placeholder:text-gray-400 dark:placeholder:text-gray-500 rounded-md text-sm focus:outline-none focus:ring-1 focus:ring-borr-blue";
-
+  const searched = canQueryDatabase && !error;
+  const exactYear = !filterYearFrom && !filterYearTo ? filterYear : "";
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row gap-4 md:gap-8">
-      <aside className="w-full md:w-64 shrink-0">
-        <MobileFilterToggle>
-          <div className="bg-white dark:bg-gray-900 p-6 rounded-lg border border-gray-200 dark:border-gray-800 md:sticky md:top-4 md:max-h-[calc(100vh-2rem)] md:overflow-y-auto space-y-6">
-            <h2 className="font-bold text-gray-900 dark:text-gray-100">Filters</h2>
-
-            <div>
-              <h3 className="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Sort By</h3>
-              <div className="space-y-1">
-                {sortOptions.map((opt) => (
-                  <a
-                    key={opt.value}
-                    href={buildUrl({ sort: opt.value === defaultSort ? "" : opt.value, page: "1" })}
-                    className={`block text-sm px-3 py-1.5 rounded-md transition-colors ${
-                      sort === opt.value ? "bg-borr-blue text-white" : "text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
-                    }`}
-                  >
-                    {opt.label}
-                  </a>
-                ))}
-              </div>
-            </div>
-
-            <form action="/search" method="get" className="space-y-5">
-              <input type="hidden" name="q" value={query} />
-              {sort !== defaultSort && <input type="hidden" name="sort" value={sort} />}
-              {filterType && <input type="hidden" name="type" value={filterType} />}
-
-              <div>
-                <label htmlFor="filter-field" className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Field</label>
-                <select id="filter-field" name="field" defaultValue={filterField} className={inputClasses}>
-                  <option value="">All fields</option>
-                  {TOP_FIELDS.map((f) => (
-                    <option key={f} value={f}>{f}</option>
-                  ))}
-                </select>
-              </div>
-
-              <div>
-                <label htmlFor="filter-institution" className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Author Affiliation</label>
-                <input id="filter-institution" type="text" name="institution" placeholder="e.g. University of Dhaka, BRAC University" defaultValue={filterInstitution} className={inputClasses} />
-              </div>
-
-              <div>
-                <span className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Year Range</span>
-                <div className="flex items-center gap-2">
-                  <input type="number" name="yearFrom" aria-label="Year from" placeholder="From" defaultValue={filterYearFrom} className={inputClasses} />
-                  <span className="text-sm text-gray-500 dark:text-gray-400 shrink-0">to</span>
-                  <input type="number" name="yearTo" aria-label="Year to" placeholder="To" defaultValue={filterYearTo} className={inputClasses} />
-                </div>
-              </div>
-
-              <div>
-                <label htmlFor="filter-access" className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Access</label>
-                <select id="filter-access" name="access" defaultValue={filterAccess} className={inputClasses}>
-                  <option value="">Any access</option>
-                  <option value="Open Access">Open Access</option>
-                </select>
-              </div>
-
-              <button type="submit" className="w-full bg-borr-blue hover:bg-blue-700 text-white font-medium py-2 rounded-md transition-colors text-sm">
-                Apply Filters
-              </button>
-              {activeFilters.length > 0 && (
-                <a href={buildUrl({ field: "", institution: "", year: "", yearFrom: "", yearTo: "", type: "", access: "", page: "1" })} className="block text-xs text-red-500 hover:underline text-center">
-                  Clear all filters
-                </a>
-              )}
-            </form>
-          </div>
-        </MobileFilterToggle>
-      </aside>
-
-      <main className="flex-1 min-w-0">
-        <form action="/search" className="mb-8">
-          {sort !== defaultSort && <input type="hidden" name="sort" value={sort} />}
-          {filterType && <input type="hidden" name="type" value={filterType} />}
-          <div className="flex shadow-sm rounded-md overflow-hidden border border-gray-300 dark:border-gray-700">
-            <input type="text" name="q" defaultValue={query} placeholder="Search papers… (press / to focus)" className="flex-1 min-w-0 px-4 py-3 bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-borr-blue" />
-            <button type="submit" className="bg-borr-navy hover:bg-opacity-90 text-white px-6 flex items-center transition-colors"><SearchIcon className="w-5 h-5 mr-2" /> Search</button>
-          </div>
-        </form>
-
-        <div className="mb-4 flex justify-between items-end border-b border-gray-200 dark:border-gray-800 pb-4">
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100">{query ? <>Results for &ldquo;{query}&rdquo;</> : "All Papers"}</h1>
-          <span className="text-gray-500 dark:text-gray-400 text-sm shrink-0 ml-4">{formatResultCount(count)} {count === 1 ? "result" : "results"}</span>
-        </div>
+    <div className="max-w-4xl mx-auto px-4 sm:px-6 py-6">
+      <PaperSearchForm key={currentQs} initial={{
+        q: query, field: filterField, institution: filterInstitution, type: filterType,
+        yearFrom: filterYearFrom || exactYear, yearTo: filterYearTo || exactYear,
+        access: filterAccess, sort: requestedSort === "newest" || requestedSort === "cited" ? requestedSort : "",
+      }} />
+      <section>
+        {searched ? <div className="mb-4 flex flex-wrap gap-2 justify-between items-end border-b border-gray-200 dark:border-gray-800 pb-4">
+          <h1 className="text-2xl font-bold break-words min-w-0">{query ? <>Results for &ldquo;{query}&rdquo;</> : "Filtered papers"}</h1>
+          <span className="text-gray-600 dark:text-gray-300 text-sm">{countMode === "lower-bound" ? `Showing ${papers?.length ?? 0} on this page` : `${formatResultCount(count)} ${count === 1 ? "result" : "results"}`}</span>
+        </div> : <h1 className="sr-only">Search papers</h1>}
+        {searched && query && <p className="mb-4 text-sm text-gray-600 dark:text-gray-300">Filters and sorting apply to up to 128 keyword matches. Use more specific keywords to narrow the search.</p>}
 
         {activeFilters.length > 0 && (
           <div className="mb-6 flex flex-wrap gap-2">
@@ -291,6 +211,7 @@ export default async function SearchPage({
                 <X className="w-3 h-3" />
               </a>
             ))}
+            <a className="text-sm underline self-center" href={buildUrl({ field: "", institution: "", year: "", yearFrom: "", yearTo: "", type: "", access: "", page: "" })}>Clear all filters</a>
           </div>
         )}
 
@@ -298,14 +219,14 @@ export default async function SearchPage({
           <div className="bg-red-50 dark:bg-red-950 text-red-700 dark:text-red-300 p-4 rounded-md border border-red-200 dark:border-red-900"><p>Error loading results: {error.message}</p></div>
         ) : !searchEnabled ? (
           <div className="text-center py-16 bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-800"><SearchIcon className="mx-auto h-12 w-12 text-gray-300 dark:text-gray-600 mb-4" /><h3 className="text-lg font-medium text-gray-900 dark:text-gray-100 mb-1">Search temporarily protected</h3><p className="text-gray-500 dark:text-gray-400">BORR public search is paused while database-read quota recovers. This prevents crawler traffic from consuming more Turso reads. Set BORR_SEARCH_ENABLED=1 in production when you are ready to re-enable it.</p>{(query || hasAnyFilter) && <p className="text-xs text-gray-400 dark:text-gray-500 mt-3">No database query was run for this request.</p>}</div>
+        ) : invalidYears ? (
+          <p role="alert">Enter a valid year range from 1000 to 2100, with the start year first.</p>
         ) : queryIsTooShort ? (
           <div className="text-center py-16 bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-800"><SearchIcon className="mx-auto h-12 w-12 text-gray-300 dark:text-gray-600 mb-4" /><h3 className="text-lg font-medium text-gray-900 dark:text-gray-100 mb-1">Enter at least 2 characters</h3><p className="text-gray-500 dark:text-gray-400">No database query was run.</p></div>
         ) : filterNeedsTextQuery ? (
-          <div className="text-center py-16 bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-800"><SearchIcon className="mx-auto h-12 w-12 text-gray-300 dark:text-gray-600 mb-4" /><h3 className="text-lg font-medium text-gray-900 dark:text-gray-100 mb-1">Add a search keyword</h3><p className="text-gray-500 dark:text-gray-400">Field and affiliation filters require a keyword so BORR can search a bounded candidate set. No database query was run.</p></div>
-        ) : !hasSearchIntent ? (
-          <div className="text-center py-16 bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-800"><SearchIcon className="mx-auto h-12 w-12 text-gray-300 dark:text-gray-600 mb-4" /><h3 className="text-lg font-medium text-gray-900 dark:text-gray-100 mb-1">Search BORR</h3><p className="text-gray-500 dark:text-gray-400">Enter a keyword above to search papers. Opening this page does not query the database.</p></div>
-        ) : !papers || papers.length === 0 ? (
-          <div className="text-center py-16 bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-800"><SearchIcon className="mx-auto h-12 w-12 text-gray-300 dark:text-gray-600 mb-4" /><h3 className="text-lg font-medium text-gray-900 dark:text-gray-100 mb-1">No papers found</h3><p className="text-gray-500 dark:text-gray-400">Try adjusting your search terms or filters.</p></div>
+          <div className="text-center py-16 bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-800"><SearchIcon className="mx-auto h-12 w-12 text-gray-300 dark:text-gray-600 mb-4" /><h3 className="text-lg font-medium text-gray-900 dark:text-gray-100 mb-1">Add a search keyword</h3><p className="text-gray-500 dark:text-gray-400">Enter at least two characters to use field or author affiliation.</p></div>
+        ) : !hasSearchIntent ? null : !papers || papers.length === 0 ? (
+          <div className="text-center py-16 bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-800"><SearchIcon className="mx-auto h-12 w-12 text-gray-300 dark:text-gray-600 mb-4" /><h3 className="text-lg font-medium text-gray-900 dark:text-gray-100 mb-1">No matches in this search</h3><p className="text-gray-500 dark:text-gray-400">Try adjusting your search terms or filters.</p></div>
         ) : (
           <div className="space-y-4">
             {papers.map((paper) => (
@@ -320,7 +241,7 @@ export default async function SearchPage({
               >
                 Previous
               </a>
-              <span className="text-sm text-gray-600 dark:text-gray-400">Page {page.toLocaleString()} of {totalPagesLabel}</span>
+              <span className="text-sm text-gray-600 dark:text-gray-400">Page {page.toLocaleString()} {countMode !== "lower-bound" && `of ${totalPagesLabel}`}</span>
               <a
                 href={hasNextPage ? buildUrl({ page: String(page + 1) }) : undefined}
                 aria-disabled={!hasNextPage}
@@ -331,7 +252,7 @@ export default async function SearchPage({
             </nav>
           </div>
         )}
-      </main>
+      </section>
     </div>
   );
 }

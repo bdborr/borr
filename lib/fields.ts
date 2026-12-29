@@ -40,3 +40,4 @@ export const TOP_FIELDS = [
   "Dentistry",
   "Veterinary",
 ] as const;
+export const PAPER_TYPES = ["Journal Article", "Review", "Conference", "Preprint", "Thesis", "Book Chapter", "Other"];
