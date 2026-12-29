@@ -17,6 +17,9 @@ const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  verification: {
+    google: "jvbaQFrGQl2YCuU561vtfKLJ07eIfZ5dwYRYlNdeqUk",
+  },
   title: {
     default: "BORR — Bangladesh Open Research Repository",
     template: "%s | BORR",
