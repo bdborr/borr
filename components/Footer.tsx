@@ -11,6 +11,9 @@ export default function Footer() {
           </div>
           
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
+            <Link href="/stats" className="hover:text-white transition-colors">Statistics</Link>
+            <Link href="/institutions" className="hover:text-white transition-colors">Institutions</Link>
+            <Link href="/topics" className="hover:text-white transition-colors">Topics</Link>
             <Link href="/about" className="hover:text-white transition-colors">About</Link>
             <Link href="/submit" className="hover:text-white transition-colors">Submit Paper</Link>
             <Link href="/contact" className="hover:text-white transition-colors">Contact</Link>

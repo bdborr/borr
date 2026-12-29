@@ -6,7 +6,7 @@ import { getLocalPaperCount, isTursoDatabaseConfigured } from "@/lib/turso-paper
 export const metadata: Metadata = {
   title: "BORR — Bangladesh Open Research Repository",
   description:
-    "The largest open-source repository of over 450,000 research papers by Bangladeshi authors, institutions, and about Bangladesh. Discover papers, authors, and citations.",
+    "The largest open-source repository of over 470,000 research papers by Bangladeshi authors, institutions, and about Bangladesh. Explore 2026 statistics, university publications, and research topics.",
   alternates: {
     canonical: "/",
   },
@@ -52,6 +52,30 @@ export default async function Home() {
             </Link>
             <Link href="/submit" className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-borr-navy dark:text-blue-200 bg-blue-100 dark:bg-blue-950 hover:bg-blue-200 dark:hover:bg-blue-900 transition-colors">
               Submit a Paper
+            </Link>
+          </div>
+
+          <div className="mt-14 pt-10 border-t border-gray-200 dark:border-gray-800 grid grid-cols-1 md:grid-cols-3 gap-5 text-left">
+            <Link href="/stats" className="group bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 hover:border-borr-blue rounded-xl p-5 shadow-sm transition-colors">
+              <p className="text-xs font-semibold uppercase tracking-wider text-borr-green dark:text-green-400">2026 Report</p>
+              <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 group-hover:text-borr-blue mt-1">Bangladesh Research Statistics</h3>
+              <p className="text-sm text-gray-600 dark:text-gray-400 mt-1.5">
+                Explore 5-year trends (1950–2026), 57,000+ papers published in 2026, and Open Access growth.
+              </p>
+            </Link>
+            <Link href="/institutions" className="group bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 hover:border-borr-blue rounded-xl p-5 shadow-sm transition-colors">
+              <p className="text-xs font-semibold uppercase tracking-wider text-borr-blue dark:text-blue-400">45 Institutions</p>
+              <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 group-hover:text-borr-blue mt-1">Universities &amp; Institutes</h3>
+              <p className="text-sm text-gray-600 dark:text-gray-400 mt-1.5">
+                Browse output and top cited works from DU, BUET, BAU, RU, JU, icddr,b, NSU, BRACU, SAU, and more.
+              </p>
+            </Link>
+            <Link href="/topics" className="group bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 hover:border-borr-blue rounded-xl p-5 shadow-sm transition-colors">
+              <p className="text-xs font-semibold uppercase tracking-wider text-borr-navy dark:text-blue-300">20 Subject Hubs</p>
+              <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 group-hover:text-borr-blue mt-1">Research Topics</h3>
+              <p className="text-sm text-gray-600 dark:text-gray-400 mt-1.5">
+                Explore curated hubs on AMR, Dengue, Climate Change, Rice Science, AI, Bangla NLP, and RMG.
+              </p>
             </Link>
           </div>
         </div>

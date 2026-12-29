@@ -8,6 +8,9 @@ import ThemeToggle from "@/components/ThemeToggle";
 
 const NAV_LINKS = [
   { href: "/search", label: "Search", icon: Search },
+  { href: "/stats", label: "Stats" },
+  { href: "/institutions", label: "Institutions" },
+  { href: "/topics", label: "Topics" },
   { href: "/submit", label: "Submit" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },

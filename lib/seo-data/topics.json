@@ -1,0 +1,3027 @@
+{
+  "asOf": "2026-12-29",
+  "topics": [
+    {
+      "slug": "machine-learning-artificial-intelligence-bangladesh",
+      "name": "Machine Learning & Artificial Intelligence",
+      "category": "Computer Science & AI",
+      "searchQuery": "machine learning deep learning",
+      "summary": "Computer vision, Bangla NLP, biomedical AI, and applied deep learning research authored by Bangladeshi scientists and engineers.",
+      "totalPapers": 23324,
+      "papers2026": 4900,
+      "openAccessPapers": 12089,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 1080
+        },
+        {
+          "year": 2021,
+          "count": 1749
+        },
+        {
+          "year": 2022,
+          "count": 1901
+        },
+        {
+          "year": 2023,
+          "count": 2518
+        },
+        {
+          "year": 2024,
+          "count": 3543
+        },
+        {
+          "year": 2025,
+          "count": 5718
+        },
+        {
+          "year": 2026,
+          "count": 4900
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "0afeab5f-6a00-51a2-a102-39928ac2b40e",
+          "doi": "10.1007/s42979-021-00592-x",
+          "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+          "authors": [
+            "Iqbal H. Sarker"
+          ],
+          "year": 2021,
+          "journal": "SN Computer Science",
+          "citations": 5075,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "4626ec03-1ea6-5672-82dc-560f460e4b91",
+          "doi": "10.1007/s42979-021-00815-1",
+          "title": "Deep Learning: A Comprehensive Overview on Techniques, Taxonomy, Applications and Research Directions",
+          "authors": [
+            "Iqbal H. Sarker"
+          ],
+          "year": 2021,
+          "journal": "SN Computer Science",
+          "citations": 2420,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "733c9a7d-a58c-5df5-8046-cd292f79593c",
+          "doi": "10.1016/j.neunet.2019.08.025",
+          "title": "MultiResUNet : Rethinking the U-Net architecture for multimodal biomedical image segmentation",
+          "authors": [
+            "Nabil Ibtehaz",
+            "M. Sohel Rahman"
+          ],
+          "year": 2019,
+          "journal": "Neural Networks",
+          "citations": 2251,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "3f79f61f-e169-500f-8154-2619ab0c33d4",
+          "doi": "10.1109/access.2020.3010287",
+          "title": "Can AI Help in Screening Viral and COVID-19 Pneumonia?",
+          "authors": [
+            "Muhammad E. H. Chowdhury",
+            "Tawsifur Rahman",
+            "Amith Khandakar"
+          ],
+          "year": 2020,
+          "journal": "IEEE Access",
+          "citations": 1898,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "0cc83e1f-7842-5462-aa78-b3d3389fd587",
+          "doi": "10.1038/nature13421",
+          "title": "Persistent gut microbiota immaturity in malnourished Bangladeshi children",
+          "authors": [
+            "Sathish Subramanian",
+            "Sayeeda Huq",
+            "Tanya Yatsunenko"
+          ],
+          "year": 2014,
+          "journal": "Nature",
+          "citations": 1310,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "5ab906a6-ccbb-5655-a5f7-0d6917143afa",
+          "doi": "10.1016/j.rser.2020.109792",
+          "title": "A review and evaluation of the state-of-the-art in PV solar power forecasting: Techniques and optimization",
+          "authors": [
+            "Razin Ahmed",
+            "Victor Sreeram",
+            "Yateendra Mishra"
+          ],
+          "year": 2020,
+          "journal": "Renewable and Sustainable Energy Reviews",
+          "citations": 1161,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "25da4762-a481-536c-afdc-1f437e5b407d",
+          "doi": "10.1007/s10462-023-10466-8",
+          "title": "Deep learning modelling techniques: current progress, applications, advantages, and challenges",
+          "authors": [
+            "Shams Forruque Ahmed",
+            "Md. Sakib Bin Alam",
+            "Maruf Hassan"
+          ],
+          "year": 2023,
+          "journal": "Artificial Intelligence Review",
+          "citations": 938,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "41f9421e-29ba-5606-9d71-cac9addb472a",
+          "doi": "10.3390/app13095783",
+          "title": "ChatGPT for Education and Research: Opportunities, Threats, and Strategies",
+          "authors": [
+            "Md. Mostafizer Rahman",
+            "Yutaka Watanobe"
+          ],
+          "year": 2023,
+          "journal": "Applied Sciences",
+          "citations": 898,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "covid-19-pandemic-bangladesh",
+      "name": "COVID-19 & Pandemic Preparedness",
+      "category": "Infectious Diseases & Public Health",
+      "searchQuery": "COVID-19 SARS-CoV-2",
+      "summary": "Epidemiology, vaccination, genomic surveillance, clinical management, and socioeconomic impacts of COVID-19 in Bangladesh.",
+      "totalPapers": 13679,
+      "papers2026": 747,
+      "openAccessPapers": 11241,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 2178
+        },
+        {
+          "year": 2021,
+          "count": 3314
+        },
+        {
+          "year": 2022,
+          "count": 2736
+        },
+        {
+          "year": 2023,
+          "count": 2201
+        },
+        {
+          "year": 2024,
+          "count": 1420
+        },
+        {
+          "year": 2025,
+          "count": 1022
+        },
+        {
+          "year": 2026,
+          "count": 747
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "da483ddd-c943-5c76-90c8-4985b410ab8a",
+          "doi": "10.1038/s41569-020-0360-5",
+          "title": "COVID-19 and the cardiovascular system",
+          "authors": [
+            "Ying‐Ying Zheng",
+            "Yi‐Tong Ma",
+            "Jinying Zhang"
+          ],
+          "year": 2020,
+          "journal": "Nature Reviews Cardiology",
+          "citations": 3061,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "3f79f61f-e169-500f-8154-2619ab0c33d4",
+          "doi": "10.1109/access.2020.3010287",
+          "title": "Can AI Help in Screening Viral and COVID-19 Pneumonia?",
+          "authors": [
+            "Muhammad E. H. Chowdhury",
+            "Tawsifur Rahman",
+            "Amith Khandakar"
+          ],
+          "year": 2020,
+          "journal": "IEEE Access",
+          "citations": 1898,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "edbf671b-c637-5080-a444-cb5497761abd",
+          "doi": "10.1093/ije/dyaa033",
+          "title": "The SARS, MERS and novel coronavirus (COVID-19) epidemics, the newest and biggest global health threats: what lessons have we learned?",
+          "authors": [
+            "Noah C. Peeri",
+            "Nistha Shrestha",
+            "Md. Siddikur Rahman"
+          ],
+          "year": 2020,
+          "journal": "International Journal of Epidemiology",
+          "citations": 1661,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "c918e7c6-8759-58a2-9cc8-2fda0526d189",
+          "doi": "10.1037/amp0000716",
+          "title": "COVID-19 and the workplace: Implications, issues, and insights for future research and action.",
+          "authors": [
+            "Kevin M. Kniffin",
+            "Jayanth Narayanan",
+            "Frederik Anseel"
+          ],
+          "year": 2020,
+          "journal": "American Psychologist",
+          "citations": 1525,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "2e733925-226b-5bb2-a1ac-dc6bdbd2d137",
+          "doi": "10.1016/j.ajp.2020.102092",
+          "title": "Epidemic of COVID-19 in China and associated Psychological Problems",
+          "authors": [
+            "Md Zahir Ahmed",
+            "Oli Ahmed",
+            "Aibao Zhou"
+          ],
+          "year": 2020,
+          "journal": "Asian Journal of Psychiatry",
+          "citations": 1399,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "1c530c39-98be-5600-8cbe-4886cb74e386",
+          "doi": "10.4269/ajtmh.20-0812",
+          "title": "COVID-19–Related Infodemic and Its Impact on Public Health: A Global Social Media Analysis",
+          "authors": [
+            "Md Saiful Islam",
+            "Tonmoy Sarkar",
+            "Sazzad Hossain Khan"
+          ],
+          "year": 2020,
+          "journal": "American Journal of Tropical Medicine and Hygiene",
+          "citations": 1187,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "b1e66483-4f39-52c3-a88e-76cc6ef002bf",
+          "doi": "10.1016/j.ijid.2021.02.107",
+          "title": "Global Tuberculosis Report 2020 – Reflections on the Global TB burden, treatment and prevention efforts",
+          "authors": [
+            "Jeremiah Chakaya",
+            "Mishal Khan",
+            "Francine Ntoumi"
+          ],
+          "year": 2021,
+          "journal": "International Journal of Infectious Diseases",
+          "citations": 1092,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "a7226e9b-976d-5753-8058-51754a85e9a3",
+          "doi": "10.12688/f1000research.24457.1",
+          "title": "Epidemiology of mental health problems in COVID-19: a review",
+          "authors": [
+            "Md Mahbub Hossain",
+            "Samia Tasnim",
+            "Abida Sultana"
+          ],
+          "year": 2020,
+          "journal": "F1000Research",
+          "citations": 1051,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "diabetes-non-communicable-diseases-bangladesh",
+      "name": "Diabetes & Non-Communicable Diseases",
+      "category": "Clinical Medicine",
+      "searchQuery": "diabetes hypertension",
+      "summary": "Prevalence, risk factors, clinical management, and health-system readiness for diabetes, hypertension, and cardiovascular diseases.",
+      "totalPapers": 10328,
+      "papers2026": 1331,
+      "openAccessPapers": 8153,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 656
+        },
+        {
+          "year": 2021,
+          "count": 764
+        },
+        {
+          "year": 2022,
+          "count": 825
+        },
+        {
+          "year": 2023,
+          "count": 907
+        },
+        {
+          "year": 2024,
+          "count": 983
+        },
+        {
+          "year": 2025,
+          "count": 1438
+        },
+        {
+          "year": 2026,
+          "count": 1331
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "731edb58-6735-543e-9553-b6292885a255",
+          "doi": "10.1016/s0140-6736(21)01330-1",
+          "title": "Worldwide trends in hypertension prevalence and progress in treatment and control from 1990 to 2019: a pooled analysis of 1201 population-representative studies with 104 million participants",
+          "authors": [
+            "Bin Zhou",
+            "Rodrigo M. Carrillo‐Larco",
+            "Goodarz Danaei"
+          ],
+          "year": 2021,
+          "journal": "The Lancet",
+          "citations": 3634,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "56708bbc-5185-567c-a5d7-7952cab794f3",
+          "doi": "10.1016/s0140-6736(19)32008-2",
+          "title": "Modifiable risk factors, cardiovascular disease, and mortality in 155 722 individuals from 21 high-income, middle-income, and low-income countries (PURE): a prospective cohort study",
+          "authors": [
+            "Salim Yusuf",
+            "Philip Joseph",
+            "Sumathy Rangarajan"
+          ],
+          "year": 2019,
+          "journal": "The Lancet",
+          "citations": 1949,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "fde7105a-cc9f-5fce-aaa3-80063547b216",
+          "doi": "10.1016/s0140-6736(14)62000-6",
+          "title": "Prognostic value of grip strength: findings from the Prospective Urban Rural Epidemiology (PURE) study",
+          "authors": [
+            "Darryl P. Leong",
+            "Koon Teo",
+            "Sumathy Rangarajan"
+          ],
+          "year": 2015,
+          "journal": "The Lancet",
+          "citations": 1830,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "f5ac5fe4-b2d0-558f-9117-cf5b00baff61",
+          "doi": "10.1016/s1473-3099(12)70121-4",
+          "title": "Estimated global mortality associated with the first 12 months of 2009 pandemic influenza A H1N1 virus circulation: a modelling study",
+          "authors": [
+            "Fatimah S. Dawood",
+            "A. Danielle Iuliano",
+            "Carrie Reed"
+          ],
+          "year": 2012,
+          "journal": "The Lancet Infectious Diseases",
+          "citations": 1370,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "4f0b8026-812b-5b04-93a4-b60fdb60ebb4",
+          "doi": "10.1016/s0140-6736(17)32252-3",
+          "title": "Associations of fats and carbohydrate intake with cardiovascular disease and mortality in 18 countries from five continents (PURE): a prospective cohort study",
+          "authors": [
+            "Mahshid Dehghan",
+            "Andrew Mente",
+            "Xiaohe Zhang"
+          ],
+          "year": 2017,
+          "journal": "The Lancet",
+          "citations": 1110,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "65399c76-7ab1-5a9c-8a30-cd5d211800ee",
+          "doi": "10.1056/nejmoa1311890",
+          "title": "Cardiovascular Risk and Events in 17 Low-, Middle-, and High-Income Countries",
+          "authors": [
+            "Salim Yusuf",
+            "Sumathy Rangarajan",
+            "Koon Teo"
+          ],
+          "year": 2014,
+          "journal": "New England Journal of Medicine",
+          "citations": 991,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "2c67a9b5-14fb-5204-98f4-cfa2df3f2bd9",
+          "doi": "10.1016/s0140-6736(11)61215-4",
+          "title": "Use of secondary prevention drugs for cardiovascular disease in the community in high-income, middle-income, and low-income countries (the PURE Study): a prospective epidemiological survey",
+          "authors": [
+            "Salim Yusuf",
+            "Shofiqul Islam",
+            "Clara K Chow"
+          ],
+          "year": 2011,
+          "journal": "The Lancet",
+          "citations": 979,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "0129bc80-c41c-5b04-8b0e-aca7f2b18c04",
+          "doi": "10.1056/nejmoa1311889",
+          "title": "Urinary Sodium and Potassium Excretion, Mortality, and Cardiovascular Events",
+          "authors": [
+            "Martin O’Donnell",
+            "Andrew Mente",
+            "Sumathy Rangarajan"
+          ],
+          "year": 2014,
+          "journal": "New England Journal of Medicine",
+          "citations": 893,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "climate-change-coastal-resilience-bangladesh",
+      "name": "Climate Change & Coastal Resilience",
+      "category": "Environment & Climate",
+      "searchQuery": "climate change",
+      "summary": "Studies on climate vulnerability, deltaic flooding, cyclones, salinity intrusion, and community-led adaptation across Bangladesh.",
+      "totalPapers": 9870,
+      "papers2026": 1184,
+      "openAccessPapers": 6524,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 573
+        },
+        {
+          "year": 2021,
+          "count": 762
+        },
+        {
+          "year": 2022,
+          "count": 722
+        },
+        {
+          "year": 2023,
+          "count": 858
+        },
+        {
+          "year": 2024,
+          "count": 1046
+        },
+        {
+          "year": 2025,
+          "count": 1419
+        },
+        {
+          "year": 2026,
+          "count": 1184
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "6b957836-0971-519b-8a2e-4d4104f0b3bb",
+          "doi": "10.1073/pnas.0709472105",
+          "title": "Impacts of climate warming on terrestrial ectotherms across latitude",
+          "authors": [
+            "Curtis Deutsch",
+            "Joshua J. Tewksbury",
+            "Raymond B. Huey"
+          ],
+          "year": 2008,
+          "journal": "Proceedings of the National Academy of Sciences",
+          "citations": 3778,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "753c9c3a-97a2-5d50-8d8a-be0736abba96",
+          "doi": "10.3390/antiox9080681",
+          "title": "Reactive Oxygen Species and Antioxidant Defense in Plants under Abiotic Stress: Revisiting the Crucial Role of a Universal Defense Regulator",
+          "authors": [
+            "Mirza Hasanuzzaman",
+            "M. H. M. Borhannuddin Bhuyan",
+            "Faisal Zulfiqar"
+          ],
+          "year": 2020,
+          "journal": "Antioxidants",
+          "citations": 2808,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "95672c66-ca98-568a-96d1-de0c09bde8d7",
+          "doi": "10.1371/journal.pone.0118571",
+          "title": "Future Coastal Population Growth and Exposure to Sea-Level Rise and Coastal Flooding - A Global Assessment",
+          "authors": [
+            "Barbara Neumann",
+            "Athanasios T. Vafeidis",
+            "Juliane Zimmermann"
+          ],
+          "year": 2015,
+          "journal": "PLoS ONE",
+          "citations": 2794,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "6c5211dd-40d9-5da5-9dbe-9f23d5a7a725",
+          "doi": "10.1007/s11356-022-19718-6",
+          "title": "A review of the global climate change impacts, adaptation, and sustainable mitigation measures",
+          "authors": [
+            "Kashif Abbass",
+            "Muhammad Qasim",
+            "Huaming Song"
+          ],
+          "year": 2022,
+          "journal": "Environmental Science and Pollution Research",
+          "citations": 2167,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "0e30310f-9e0c-598c-b63c-645acd2c3823",
+          "doi": "10.3390/antiox10020277",
+          "title": "Abiotic Stress and Reactive Oxygen Species: Generation, Signaling, and Defense Mechanisms",
+          "authors": [
+            "Swati Sachdev",
+            "Shamim Akhtar Ansari",
+            "Mohammad Israil Ansari"
+          ],
+          "year": 2021,
+          "journal": "Antioxidants",
+          "citations": 1437,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "7538a1ea-b503-5925-9202-21344daab663",
+          "doi": "10.1111/j.1467-2979.2008.00310.x",
+          "title": "Vulnerability of national economies to the impacts of climate change on fisheries",
+          "authors": [
+            "Edward H. Allison",
+            "Allison L. Perry",
+            "Marie‐Caroline Badjeck"
+          ],
+          "year": 2009,
+          "journal": "Fish and Fisheries",
+          "citations": 1235,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "def241bf-4cc6-5e86-b89b-146e820a5b7e",
+          "doi": "10.3390/molecules24142558",
+          "title": "Applications of Nanotechnology in Plant Growth and Crop Protection: A Review",
+          "authors": [
+            "Yifen Shang",
+            "Md. Kamrul Hasan",
+            "Golam Jalal Ahammed"
+          ],
+          "year": 2019,
+          "journal": "Molecules",
+          "citations": 1218,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "85ed08f5-8e01-57e7-a96d-049d1813fe2d",
+          "doi": null,
+          "title": "The environment as hazard",
+          "authors": [
+            "Ian Burton",
+            "Robert W. Kates",
+            "Gilbert F. White"
+          ],
+          "year": 1978,
+          "journal": null,
+          "citations": 1163,
+          "accessType": "Unknown"
+        }
+      ]
+    },
+    {
+      "slug": "mental-health-bangladesh",
+      "name": "Mental Health & Wellbeing",
+      "category": "Public Health & Psychology",
+      "searchQuery": "mental health depression",
+      "summary": "Population mental health, university student wellbeing, depression and anxiety epidemiology, and community mental health services.",
+      "totalPapers": 9178,
+      "papers2026": 1557,
+      "openAccessPapers": 7055,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 662
+        },
+        {
+          "year": 2021,
+          "count": 765
+        },
+        {
+          "year": 2022,
+          "count": 768
+        },
+        {
+          "year": 2023,
+          "count": 857
+        },
+        {
+          "year": 2024,
+          "count": 1130
+        },
+        {
+          "year": 2025,
+          "count": 1652
+        },
+        {
+          "year": 2026,
+          "count": 1557
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "56708bbc-5185-567c-a5d7-7952cab794f3",
+          "doi": "10.1016/s0140-6736(19)32008-2",
+          "title": "Modifiable risk factors, cardiovascular disease, and mortality in 155 722 individuals from 21 high-income, middle-income, and low-income countries (PURE): a prospective cohort study",
+          "authors": [
+            "Salim Yusuf",
+            "Philip Joseph",
+            "Sumathy Rangarajan"
+          ],
+          "year": 2019,
+          "journal": "The Lancet",
+          "citations": 1949,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "45cb411d-085e-5b50-bcff-949932f84a44",
+          "doi": "10.1016/s0140-6736(11)60555-2",
+          "title": "Inequality in early childhood: risk and protective factors for early child development",
+          "authors": [
+            "Susan Walker",
+            "Theodore D. Wachs",
+            "Sally Grantham‐McGregor"
+          ],
+          "year": 2011,
+          "journal": "The Lancet",
+          "citations": 1764,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "2e733925-226b-5bb2-a1ac-dc6bdbd2d137",
+          "doi": "10.1016/j.ajp.2020.102092",
+          "title": "Epidemic of COVID-19 in China and associated Psychological Problems",
+          "authors": [
+            "Md Zahir Ahmed",
+            "Oli Ahmed",
+            "Aibao Zhou"
+          ],
+          "year": 2020,
+          "journal": "Asian Journal of Psychiatry",
+          "citations": 1399,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "a7226e9b-976d-5753-8058-51754a85e9a3",
+          "doi": "10.12688/f1000research.24457.1",
+          "title": "Epidemiology of mental health problems in COVID-19: a review",
+          "authors": [
+            "Md Mahbub Hossain",
+            "Samia Tasnim",
+            "Abida Sultana"
+          ],
+          "year": 2020,
+          "journal": "F1000Research",
+          "citations": 1051,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "27cd3840-8142-5946-ab0e-4e74612f5e92",
+          "doi": "10.1016/j.ijmedinf.2017.02.002",
+          "title": "Understanding factors influencing the adoption of mHealth by the elderly: An extension of the UTAUT model",
+          "authors": [
+            "Md. Rakibul Hoque",
+            "Golam Sorwar"
+          ],
+          "year": 2017,
+          "journal": "International Journal of Medical Informatics",
+          "citations": 1023,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "62872c2d-53b3-58ef-a6a3-8ed14f589575",
+          "doi": "10.1596/0-1952-1601-6",
+          "title": "Can Anyone Hear Us?",
+          "authors": [
+            "Deepa naraya",
+            "Raj Patel",
+            "Kai A. Schafft"
+          ],
+          "year": 2000,
+          "journal": "The World Bank eBooks",
+          "citations": 912,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "eb9cef56-85ed-52fb-90c3-e9dfadd56855",
+          "doi": "10.1371/journal.pone.0238162",
+          "title": "Depression and anxiety among university students during the COVID-19 pandemic in Bangladesh: A web-based cross-sectional survey",
+          "authors": [
+            "Md. Akhtarul Islam",
+            "Sutapa Dey Barna",
+            "Hasin Raihan"
+          ],
+          "year": 2020,
+          "journal": "PLoS ONE",
+          "citations": 842,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "115ee943-2e60-52ed-bc3f-b3dd08633df4",
+          "doi": "10.1177/0146167293196005",
+          "title": "Dimensions of Contact as Predictors of Intergroup Anxiety, Perceived Out-Group Variability, and Out-Group Attitude: An Integrative Model",
+          "authors": [
+            "Mir Rabiul Islam",
+            "Miles Hewstone"
+          ],
+          "year": 1993,
+          "journal": "Personality and Social Psychology Bulletin",
+          "citations": 785,
+          "accessType": "Unknown"
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-rice-food-security-bangladesh",
+      "name": "Agriculture, Rice & Food Security",
+      "category": "Agriculture & Food Systems",
+      "searchQuery": "rice yield agriculture",
+      "summary": "Agronomy, crop genetics, stress-tolerant rice cultivars, soil health, and national food security studies from Bangladesh.",
+      "totalPapers": 7020,
+      "papers2026": 799,
+      "openAccessPapers": 5138,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 459
+        },
+        {
+          "year": 2021,
+          "count": 503
+        },
+        {
+          "year": 2022,
+          "count": 482
+        },
+        {
+          "year": 2023,
+          "count": 451
+        },
+        {
+          "year": 2024,
+          "count": 583
+        },
+        {
+          "year": 2025,
+          "count": 873
+        },
+        {
+          "year": 2026,
+          "count": 799
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "9c644f8c-f51c-5467-bb57-6eb51697f3e1",
+          "doi": "10.1038/ncomms1467",
+          "title": "Genome-wide association mapping reveals a rich genetic architecture of complex traits in Oryza sativa",
+          "authors": [
+            "Keyan Zhao",
+            "Chih‐Wei Tung",
+            "Georgia C. Eizenga"
+          ],
+          "year": 2011,
+          "journal": "Nature Communications",
+          "citations": 1473,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "def241bf-4cc6-5e86-b89b-146e820a5b7e",
+          "doi": "10.3390/molecules24142558",
+          "title": "Applications of Nanotechnology in Plant Growth and Crop Protection: A Review",
+          "authors": [
+            "Yifen Shang",
+            "Md. Kamrul Hasan",
+            "Golam Jalal Ahammed"
+          ],
+          "year": 2019,
+          "journal": "Molecules",
+          "citations": 1218,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "a8fbad7b-bea5-5aa8-8da4-4eb915f54831",
+          "doi": "10.1021/es0259842",
+          "title": "Arsenic Contamination of Bangladesh Paddy Field Soils:  Implications for Rice Contribution to Arsenic Consumption",
+          "authors": [
+            "Andrew A. Meharg",
+            "Md. Mazibur Rahman"
+          ],
+          "year": 2002,
+          "journal": "Environmental Science & Technology",
+          "citations": 1011,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "4a519fa5-2bf0-54d9-9662-1e063f2bdfa2",
+          "doi": "10.1186/s40066-017-0130-8",
+          "title": "A review on mechanisms and commercial aspects of food preservation and processing",
+          "authors": [
+            "Sadat Kamal Amit",
+            "Md. Mezbah Uddin",
+            "Rizwanur Rahman"
+          ],
+          "year": 2017,
+          "journal": "Agriculture & Food Security",
+          "citations": 667,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "b44c578d-103e-5aaf-99bd-9f14cc592964",
+          "doi": "10.1596/978-0-1952-0851-1",
+          "title": "World Development Report 1990",
+          "authors": [
+            "World Bank"
+          ],
+          "year": 1990,
+          "journal": "World Bank Publications eBooks",
+          "citations": 643,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "acfc6df8-baf5-57cb-82d6-961a4b0b8ade",
+          "doi": "10.1021/es0101678",
+          "title": "Arsenic Accumulation and Metabolism in Rice (<i>Oryza sativa</i> L.)",
+          "authors": [
+            "Joinal Abedin",
+            "Malcolm S. Cresser",
+            "Andy A. Meharg"
+          ],
+          "year": 2002,
+          "journal": "Environmental Science & Technology",
+          "citations": 614,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "48a0e781-60c6-55af-8109-f8eccec02c04",
+          "doi": "10.1016/s0378-4290(02)00219-8",
+          "title": "How extensive are yield declines in long-term rice–wheat experiments in Asia?",
+          "authors": [
+            "J. K. Ladha",
+            "David Dawe",
+            "Himanshu Pathak"
+          ],
+          "year": 2003,
+          "journal": "Field Crops Research",
+          "citations": 605,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "741a31f4-1ff8-5209-80eb-0a6d5ef8c372",
+          "doi": "10.1021/es060222i",
+          "title": "Increase in Rice Grain Arsenic for Regions of Bangladesh Irrigating Paddies with Elevated Arsenic in Groundwaters",
+          "authors": [
+            "Paul N. Williams",
+            "Md. Rafiqul Islam",
+            "Eureka Adomako"
+          ],
+          "year": 2006,
+          "journal": "Environmental Science & Technology",
+          "citations": 548,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "cancer-oncology-bangladesh",
+      "name": "Cancer & Oncology",
+      "category": "Clinical Medicine",
+      "searchQuery": "cancer oncology",
+      "summary": "Cancer epidemiology, molecular oncology, early screening, and clinical outcomes across Bangladesh's oncology centers.",
+      "totalPapers": 6242,
+      "papers2026": 864,
+      "openAccessPapers": 4506,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 369
+        },
+        {
+          "year": 2021,
+          "count": 403
+        },
+        {
+          "year": 2022,
+          "count": 468
+        },
+        {
+          "year": 2023,
+          "count": 561
+        },
+        {
+          "year": 2024,
+          "count": 676
+        },
+        {
+          "year": 2025,
+          "count": 982
+        },
+        {
+          "year": 2026,
+          "count": 864
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "65bbf91f-9550-5f39-9410-a246515ef0d3",
+          "doi": "10.1016/s1470-2045(10)70230-8",
+          "title": "Human papillomavirus genotype attribution in invasive cervical cancer: a retrospective cross-sectional worldwide study",
+          "authors": [
+            "Silvia de Sanjosé",
+            "Wim Quint",
+            "Laia Alemany"
+          ],
+          "year": 2010,
+          "journal": "The Lancet Oncology",
+          "citations": 2725,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "412edd5d-e780-5a9c-a2d5-dee9af7b85f0",
+          "doi": "10.1001/jamaoncol.2019.2996",
+          "title": "Global, Regional, and National Cancer Incidence, Mortality, Years of Life Lost, Years Lived With Disability, and Disability-Adjusted Life-Years for 29 Cancer Groups, 1990 to 2017",
+          "authors": [
+            "Christina Fitzmaurice",
+            "Degu Abate",
+            "Naghmeh Abbasi"
+          ],
+          "year": 2019,
+          "journal": "JAMA Oncology",
+          "citations": 2660,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "1a5632e9-a7be-5813-9976-9b3ac7b57f13",
+          "doi": "10.1016/s0140-6736(16)31392-7",
+          "title": "The global burden of women’s cancers: a grand challenge in global health",
+          "authors": [
+            "Ophira Ginsburg",
+            "Freddie Bray",
+            "Michel P. Coleman"
+          ],
+          "year": 2016,
+          "journal": "The Lancet",
+          "citations": 1133,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "5de25b9d-d6a4-5410-8451-889a148511c6",
+          "doi": "10.1016/s2468-1253(19)30342-5",
+          "title": "Liver diseases in the Asia-Pacific region: a Lancet Gastroenterology &amp; Hepatology Commission",
+          "authors": [
+            "Shiv Kumar Sarin",
+            "Manoj Kumar",
+            "Mohammed Eslam"
+          ],
+          "year": 2019,
+          "journal": "The Lancet. Gastroenterology & hepatology",
+          "citations": 522,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "3bfd357c-985a-5770-b1b8-ee644b5f386b",
+          "doi": "10.7314/apjcp.2013.14.10.5567",
+          "title": "Epidemiology of Oral Cancer in Asia in the Past Decade- An Update (2000-2012)",
+          "authors": [
+            "Sree Vidya Krishna Rao",
+            "Gloria Mejía",
+            "Kaye Roberts‐Thomson"
+          ],
+          "year": 2013,
+          "journal": "Asian Pacific Journal of Cancer Prevention",
+          "citations": 490,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "4e9ae56c-266f-56b8-9c97-d29e2c2c81ea",
+          "doi": "10.1093/jnci/djw199",
+          "title": "Activation of STING-Dependent Innate Immune Signaling By S-Phase-Specific DNA Damage in Breast Cancer",
+          "authors": [
+            "Eileen E. Parkes",
+            "Steven M. Walker",
+            "Laura E. Taggart"
+          ],
+          "year": 2016,
+          "journal": "JNCI Journal of the National Cancer Institute",
+          "citations": 459,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "23f9ec0e-ee3b-560d-8faa-87ab7289a7ff",
+          "doi": "10.5858/arpa.2012-0720-oa",
+          "title": "Molecular Testing Guideline for Selection of Lung Cancer Patients for EGFR and ALK Tyrosine Kinase Inhibitors: Guideline from the College of American Pathologists, International Association for the Study of Lung Cancer, ",
+          "authors": [
+            "Neal I. Lindeman",
+            "Philip T. Cagle",
+            "Mary Beth Beasley"
+          ],
+          "year": 2013,
+          "journal": "Archives of Pathology & Laboratory Medicine",
+          "citations": 428,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "6c761b9f-ecf9-578b-8045-a0a8990e03e0",
+          "doi": "10.1002/cncr.21622",
+          "title": "Oral mucositis in patients undergoing radiation treatment for head and neck carcinoma",
+          "authors": [
+            "Montserrat Vera‐Llonch",
+            "Gerry Oster",
+            "May Hagiwara"
+          ],
+          "year": 2005,
+          "journal": "Cancer",
+          "citations": 388,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "renewable-energy-power-systems-bangladesh",
+      "name": "Renewable Energy & Smart Grids",
+      "category": "Energy & Electrical Engineering",
+      "searchQuery": "renewable energy solar",
+      "summary": "Solar PV deployment, rural microgrids, power system stability, and clean energy transition engineering in Bangladesh.",
+      "totalPapers": 5421,
+      "papers2026": 672,
+      "openAccessPapers": 2773,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 291
+        },
+        {
+          "year": 2021,
+          "count": 397
+        },
+        {
+          "year": 2022,
+          "count": 429
+        },
+        {
+          "year": 2023,
+          "count": 540
+        },
+        {
+          "year": 2024,
+          "count": 638
+        },
+        {
+          "year": 2025,
+          "count": 824
+        },
+        {
+          "year": 2026,
+          "count": 672
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "0d60f3c7-7c67-5b50-bf3c-fbeb0a2541f2",
+          "doi": "10.1016/j.enconman.2018.03.088",
+          "title": "Hydrogen production, storage, transportation and key challenges with applications: A review",
+          "authors": [
+            "Abdalla M. Abdalla",
+            "Shahzad Hossain",
+            "Ozzan B. Nisfindy"
+          ],
+          "year": 2018,
+          "journal": "Energy Conversion and Management",
+          "citations": 1752,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "1c74746c-5a9c-575d-876b-a879865545b3",
+          "doi": "10.1016/j.rser.2022.112279",
+          "title": "Environmental impact of renewable energy source based electrical power plants: Solar, wind, hydroelectric, biomass, geothermal, tidal, ocean, and osmotic",
+          "authors": [
+            "Abidur Rahman",
+            "Omar Farrok",
+            "M. Mejbaul Haque"
+          ],
+          "year": 2022,
+          "journal": "Renewable and Sustainable Energy Reviews",
+          "citations": 1064,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "c20586f3-a018-5ecc-82bb-e18ddc771cbe",
+          "doi": "10.1596/0-8213-4470-6",
+          "title": "The Political Economy of Democratic Decentralization",
+          "authors": [
+            "James Manor"
+          ],
+          "year": 1999,
+          "journal": "The World Bank eBooks",
+          "citations": 954,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "c4735307-0bd7-595a-a5d4-623370eac0b6",
+          "doi": "10.1039/c7ee03031b",
+          "title": "Graphene aerogels for efficient energy storage and conversion",
+          "authors": [
+            "Jiajun Mao",
+            "James Iocozzia",
+            "Jianying Huang"
+          ],
+          "year": 2018,
+          "journal": "Energy & Environmental Science",
+          "citations": 806,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "3250d308-4270-5f53-870d-26e0b4637504",
+          "doi": "10.1016/j.esr.2019.100431",
+          "title": "An overview of solar photovoltaic panels’ end-of-life material recycling",
+          "authors": [
+            "Shahariar Chowdhury",
+            "Kazi Sajedur Rahman",
+            "Tanjia Chowdhury"
+          ],
+          "year": 2019,
+          "journal": "Energy Strategy Reviews",
+          "citations": 751,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "b7002980-73e3-5310-aa06-562a548d5788",
+          "doi": "10.3390/en10081217",
+          "title": "A Comprehensive Study of Key Electric Vehicle (EV) Components, Technologies, Challenges, Impacts, and Future Direction of Development",
+          "authors": [
+            "Fuad Un-Noor",
+            "Sanjeevikumar Padmanaban",
+            "Lucian Mihet‐Popa"
+          ],
+          "year": 2017,
+          "journal": "Energies",
+          "citations": 687,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "644e2780-dd76-5e97-8282-28fcb9e6a02a",
+          "doi": "10.1016/j.eneco.2011.08.015",
+          "title": "Why do some emerging economies proactively accelerate the adoption of renewable energy?",
+          "authors": [
+            "Ruhul Salim",
+            "Shuddhasattwa Rafiq"
+          ],
+          "year": 2011,
+          "journal": "Energy Economics",
+          "citations": 549,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "a0c43b2a-1ec9-53a5-8c7f-48fd98b40c80",
+          "doi": "10.1109/access.2019.2894819",
+          "title": "Application of Big Data and Machine Learning in Smart Grid, and Associated Security Concerns: A Review",
+          "authors": [
+            "Eklas Hossain",
+            "Imtiaj Khan",
+            "Fuad Un-Noor"
+          ],
+          "year": 2019,
+          "journal": "IEEE Access",
+          "citations": 498,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "antimicrobial-resistance-bangladesh",
+      "name": "Antimicrobial Resistance (AMR)",
+      "category": "Public Health & Microbiology",
+      "searchQuery": "antimicrobial resistance",
+      "summary": "Research on antibiotic resistance, multidrug-resistant pathogens, clinical and veterinary stewardship, and One Health AMR surveillance across Bangladesh.",
+      "totalPapers": 4280,
+      "papers2026": 760,
+      "openAccessPapers": 3639,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 252
+        },
+        {
+          "year": 2021,
+          "count": 324
+        },
+        {
+          "year": 2022,
+          "count": 324
+        },
+        {
+          "year": 2023,
+          "count": 375
+        },
+        {
+          "year": 2024,
+          "count": 449
+        },
+        {
+          "year": 2025,
+          "count": 669
+        },
+        {
+          "year": 2026,
+          "count": 760
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "6c5211dd-40d9-5da5-9dbe-9f23d5a7a725",
+          "doi": "10.1007/s11356-022-19718-6",
+          "title": "A review of the global climate change impacts, adaptation, and sustainable mitigation measures",
+          "authors": [
+            "Kashif Abbass",
+            "Muhammad Qasim",
+            "Huaming Song"
+          ],
+          "year": 2022,
+          "journal": "Environmental Science and Pollution Research",
+          "citations": 2167,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "91281dbb-afc5-52b7-8dca-b8dc82075ad0",
+          "doi": "10.3390/healthcare11131946",
+          "title": "Antimicrobial Resistance: A Growing Serious Threat for Global Public Health",
+          "authors": [
+            "Md. Abdus Salam",
+            "Md. Yusuf Al-Amin",
+            "Moushumi Tabassoom Salam"
+          ],
+          "year": 2023,
+          "journal": "Healthcare",
+          "citations": 1715,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "28737a3a-a8ff-568e-925b-65d00444471a",
+          "doi": "10.1073/pnas.2113947119",
+          "title": "Pharmaceutical pollution of the world’s rivers",
+          "authors": [
+            "John L. Wilkinson",
+            "Alistair B.A. Boxall",
+            "Dana W. Kolpin"
+          ],
+          "year": 2022,
+          "journal": "Proceedings of the National Academy of Sciences",
+          "citations": 1483,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "2a513e3d-28d1-56b8-be20-b951638665e8",
+          "doi": "10.1016/j.jiph.2021.10.020",
+          "title": "Antibiotic resistance in microbes: History, mechanisms, therapeutic strategies and future prospects",
+          "authors": [
+            "Tanvir Mahtab Uddin",
+            "Arka Chakraborty",
+            "Ameer Khusro"
+          ],
+          "year": 2021,
+          "journal": "Journal of Infection and Public Health",
+          "citations": 1237,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "f990c2a5-28d7-599e-b5f6-7ab1ee257104",
+          "doi": "10.1128/cmr.18.3.465-483.2005",
+          "title": "Enterotoxigenic <i>Escherichia coli</i> in Developing Countries: Epidemiology, Microbiology, Clinical Features, Treatment, and Prevention",
+          "authors": [
+            "Firdausi Qadri",
+            "Ann–Mari Svennerholm",
+            "Shah M. Faruque"
+          ],
+          "year": 2005,
+          "journal": "Clinical Microbiology Reviews",
+          "citations": 959,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "bfd04f9f-9d47-566d-be0b-6a910e1e1e26",
+          "doi": "10.1093/clinids/15.1.77",
+          "title": "Antimicrobial Resistance in Streptococcus pneumoniae: An Overview",
+          "authors": [
+            "Peter C. Appelbaum"
+          ],
+          "year": 1992,
+          "journal": "Clinical Infectious Diseases",
+          "citations": 882,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "a72ef635-45eb-5759-9153-d3d0f5f0f0a5",
+          "doi": "10.7759/cureus.1403",
+          "title": "A Review on Antibiotic Resistance: Alarm Bells are Ringing",
+          "authors": [
+            "Sojib Bin Zaman",
+            "Muhammed Awlad Hussain",
+            "Rachel Nye"
+          ],
+          "year": 2017,
+          "journal": "Cureus",
+          "citations": 857,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "409f7423-21fb-515a-a601-52f77508e715",
+          "doi": "10.1111/raq.12344",
+          "title": "Antibiotic use in aquaculture, policies and regulation, health and environmental risks: a review of the top 15 major producers",
+          "authors": [
+            "Ronald Lulijwa",
+            "Emmanuel Rupia",
+            "Andrea C. Alfaro"
+          ],
+          "year": 2019,
+          "journal": "Reviews in Aquaculture",
+          "citations": 766,
+          "accessType": "Unknown"
+        }
+      ]
+    },
+    {
+      "slug": "aquaculture-fisheries-bangladesh",
+      "name": "Aquaculture & Fisheries",
+      "category": "Fisheries & Marine Science",
+      "searchQuery": "aquaculture fisheries",
+      "summary": "Freshwater and coastal aquaculture, hilsa conservation, fish nutrition, disease management, and blue-economy research in Bangladesh.",
+      "totalPapers": 4201,
+      "papers2026": 458,
+      "openAccessPapers": 2723,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 319
+        },
+        {
+          "year": 2021,
+          "count": 353
+        },
+        {
+          "year": 2022,
+          "count": 326
+        },
+        {
+          "year": 2023,
+          "count": 279
+        },
+        {
+          "year": 2024,
+          "count": 320
+        },
+        {
+          "year": 2025,
+          "count": 487
+        },
+        {
+          "year": 2026,
+          "count": 458
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "300330a1-ab9b-576e-8d4c-c8be78181ed9",
+          "doi": "10.1146/annurev-environ-101718-033302",
+          "title": "The State of the World's Mangrove Forests: Past, Present, and Future",
+          "authors": [
+            "Daniel A. Friess",
+            "Kerrylee Rogers",
+            "Catherine E. Lovelock"
+          ],
+          "year": 2019,
+          "journal": "Annual Review of Environment and Resources",
+          "citations": 874,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "409f7423-21fb-515a-a601-52f77508e715",
+          "doi": "10.1111/raq.12344",
+          "title": "Antibiotic use in aquaculture, policies and regulation, health and environmental risks: a review of the top 15 major producers",
+          "authors": [
+            "Ronald Lulijwa",
+            "Emmanuel Rupia",
+            "Andrea C. Alfaro"
+          ],
+          "year": 2019,
+          "journal": "Reviews in Aquaculture",
+          "citations": 766,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "6809fa52-4754-5145-b199-1092cf749ef3",
+          "doi": "10.1016/j.desal.2011.09.029",
+          "title": "Removal of total ammonia nitrogen (TAN), nitrate and total organic carbon (TOC) from aquaculture wastewater using electrochemical technology: A review",
+          "authors": [
+            "Wei Tze Mook",
+            "Mohammed Harun Chakrabarti",
+            "Mohamed Kheireddine Aroua"
+          ],
+          "year": 2011,
+          "journal": "Desalination",
+          "citations": 512,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "41b10db2-81dd-5925-9db2-21135f9f614b",
+          "doi": "10.1111/j.1365-2699.2007.01806.x",
+          "title": "Mangrove forest distributions and dynamics (1975–2005) of the tsunami‐affected region of Asia†",
+          "authors": [
+            "Chandra Giri",
+            "Zhiliang Zhu",
+            "Larry L. Tieszen"
+          ],
+          "year": 2007,
+          "journal": "Journal of Biogeography",
+          "citations": 411,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "81794ee2-f8d1-5f11-97c9-f94a3e357354",
+          "doi": "10.1016/j.aquaculture.2013.07.028",
+          "title": "Use of veterinary medicines, feed additives and probiotics in four major internationally traded aquaculture species farmed in Asia",
+          "authors": [
+            "Andreu Rico",
+            "Trần Minh Phú",
+            "Kriengkrai Satapornvanit"
+          ],
+          "year": 2013,
+          "journal": "Aquaculture",
+          "citations": 394,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "f19fa6d6-82c8-525c-8b5d-676e1a219bb9",
+          "doi": "10.1016/j.jfca.2015.03.002",
+          "title": "Nutrient composition of important fish species in Bangladesh and potential contribution to recommended nutrient intakes",
+          "authors": [
+            "Jessica Bogard",
+            "Shakuntala H. Thilsted",
+            "Geoffrey C. Marks"
+          ],
+          "year": 2015,
+          "journal": "Journal of Food Composition and Analysis",
+          "citations": 355,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "c23223b4-9ddb-51e0-91b0-843142b951fd",
+          "doi": "10.1007/s11356-021-17825-4",
+          "title": "Antibiotics, antibiotic-resistant bacteria, and resistance genes in aquaculture: risks, current concern, and future thinking",
+          "authors": [
+            "Anwar Hossain",
+            "Md. Habibullah‐Al‐Mamun",
+            "Ichiro Nagano"
+          ],
+          "year": 2022,
+          "journal": "Environmental Science and Pollution Research",
+          "citations": 324,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "c1355715-e131-5e18-aef1-1aa5dd9f5310",
+          "doi": "10.1038/s41598-020-68231-8",
+          "title": "Quantifying greenhouse gas emissions from global aquaculture",
+          "authors": [
+            "Michael MacLeod",
+            "Mohammad R. Hasan",
+            "David Robb"
+          ],
+          "year": 2020,
+          "journal": "Scientific Reports",
+          "citations": 320,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "microfinance-financial-inclusion-bangladesh",
+      "name": "Microfinance & Development Economics",
+      "category": "Economics & Finance",
+      "searchQuery": "microfinance financial inclusion",
+      "summary": "Microfinance impact, women's empowerment, mobile financial services (MFS), remittances, and poverty reduction research.",
+      "totalPapers": 3836,
+      "papers2026": 382,
+      "openAccessPapers": 2039,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 176
+        },
+        {
+          "year": 2021,
+          "count": 143
+        },
+        {
+          "year": 2022,
+          "count": 149
+        },
+        {
+          "year": 2023,
+          "count": 143
+        },
+        {
+          "year": 2024,
+          "count": 217
+        },
+        {
+          "year": 2025,
+          "count": 297
+        },
+        {
+          "year": 2026,
+          "count": 382
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "ff1c73b5-5f46-5547-8c39-f7020b0aed3d",
+          "doi": "10.1086/250037",
+          "title": "The impact of Group‐Based Credit Programs on Poor Households in Bangladesh: Does the Gender of Participants Matter?",
+          "authors": [
+            "Mark M. Pitt",
+            "Shahidur R. Khandker"
+          ],
+          "year": 1998,
+          "journal": "Journal of Political Economy",
+          "citations": 1708,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "aa87afde-1278-5b46-8132-f263bcc5366d",
+          "doi": "10.5860/choice.43-3485",
+          "title": "The economics of microfinance",
+          "authors": [],
+          "year": 2006,
+          "journal": "Choice Reviews Online",
+          "citations": 1344,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "cd6e6b3c-2471-5fed-bffd-decdb74da5ab",
+          "doi": "10.1093/wber/4.3.351",
+          "title": "Peer Monitoring and Credit Markets",
+          "authors": [
+            "Joseph E. Stiglitz"
+          ],
+          "year": 1990,
+          "journal": "The World Bank Economic Review",
+          "citations": 1304,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "6fd4e5ca-f5bc-5a06-b066-a2d1d3654130",
+          "doi": "10.1093/wber/lhi008",
+          "title": "Microfinance and Poverty: Evidence Using Panel Data from Bangladesh",
+          "authors": [
+            "Shahidur R. Khandker"
+          ],
+          "year": 2005,
+          "journal": "The World Bank Economic Review",
+          "citations": 1246,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "5fac20bd-5879-54bb-819e-bf7716f4bf9b",
+          "doi": "10.1016/0304-3878(94)00045-e",
+          "title": "Group lending, repayment incentives and social collateral",
+          "authors": [
+            "Timothy Besley",
+            "Stephen Coate"
+          ],
+          "year": 1995,
+          "journal": "Journal of Development Economics",
+          "citations": 1214,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "556bc6c3-6658-5844-9cda-962331b0612b",
+          "doi": "10.5860/choice.37-4016",
+          "title": "Banker to the poor: micro-lending and the battle against world poverty",
+          "authors": [],
+          "year": 2000,
+          "journal": "Choice Reviews Online",
+          "citations": 1149,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "08c33a47-3701-5451-b07a-50dc44ac46a1",
+          "doi": "10.5860/choice.47-0985",
+          "title": "Portfolios of the poor: how the world's poor live on $2 a day",
+          "authors": [],
+          "year": 2009,
+          "journal": "Choice Reviews Online",
+          "citations": 963,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "62872c2d-53b3-58ef-a6a3-8ed14f589575",
+          "doi": "10.1596/0-1952-1601-6",
+          "title": "Can Anyone Hear Us?",
+          "authors": [
+            "Deepa naraya",
+            "Raj Patel",
+            "Kai A. Schafft"
+          ],
+          "year": 2000,
+          "journal": "The World Bank eBooks",
+          "citations": 912,
+          "accessType": "Unknown"
+        }
+      ]
+    },
+    {
+      "slug": "maternal-child-health-nutrition-bangladesh",
+      "name": "Maternal & Child Health",
+      "category": "Public Health",
+      "searchQuery": "maternal child health",
+      "summary": "Public health research covering maternal care, neonatal survival, childhood nutrition, stunting, and health-system equity in Bangladesh.",
+      "totalPapers": 3562,
+      "papers2026": 370,
+      "openAccessPapers": 2727,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 244
+        },
+        {
+          "year": 2021,
+          "count": 225
+        },
+        {
+          "year": 2022,
+          "count": 216
+        },
+        {
+          "year": 2023,
+          "count": 205
+        },
+        {
+          "year": 2024,
+          "count": 246
+        },
+        {
+          "year": 2025,
+          "count": 377
+        },
+        {
+          "year": 2026,
+          "count": 370
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "e9485d30-1cb5-5026-998d-4d3e7fe3ea83",
+          "doi": "10.1016/s0140-6736(16)31679-8",
+          "title": "Global, regional, and national comparative risk assessment of 79 behavioural, environmental and occupational, and metabolic risks or clusters of risks, 1990–2015: a systematic analysis for the Global Burden of Disease St",
+          "authors": [
+            "Mohammad H. Forouzanfar",
+            "Ashkan Afshin",
+            "Lily Alexander"
+          ],
+          "year": 2016,
+          "journal": "The Lancet",
+          "citations": 7788,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "b7a9b426-5539-5784-b26f-a29005d7d31f",
+          "doi": "10.1016/s0140-6736(07)61693-6",
+          "title": "What works? Interventions for maternal and child undernutrition and survival",
+          "authors": [
+            "Zulfiqar A Bhutta",
+            "Tahmeed Ahmed",
+            "Robert E. Black"
+          ],
+          "year": 2008,
+          "journal": "The Lancet",
+          "citations": 2262,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "45cb411d-085e-5b50-bcff-949932f84a44",
+          "doi": "10.1016/s0140-6736(11)60555-2",
+          "title": "Inequality in early childhood: risk and protective factors for early child development",
+          "authors": [
+            "Susan Walker",
+            "Theodore D. Wachs",
+            "Sally Grantham‐McGregor"
+          ],
+          "year": 2011,
+          "journal": "The Lancet",
+          "citations": 1764,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "62d59ba9-770b-5363-8803-2911586bb664",
+          "doi": "10.1002/14651858.cd003517.pub2",
+          "title": "Optimal duration of exclusive breastfeeding",
+          "authors": [
+            "Michael S. Kramer",
+            "Ritsuko Kakuma"
+          ],
+          "year": 2012,
+          "journal": "Cochrane Database of Systematic Reviews",
+          "citations": 1701,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "0a5e9126-200c-558a-a55a-ee31c2eec2c0",
+          "doi": "10.1016/s2214-109x(13)70006-8",
+          "title": "National and regional estimates of term and preterm babies born small for gestational age in 138 low-income and middle-income countries in 2010",
+          "authors": [
+            "Anne CC Lee",
+            "Joanne Katz",
+            "Hannah Blencowe"
+          ],
+          "year": 2013,
+          "journal": "The Lancet Global Health",
+          "citations": 856,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "d9b659e3-dcee-5fc1-89fc-f89a58d4d92e",
+          "doi": "10.1596/1813-9450-1994",
+          "title": "Estimating Wealth Effects without Expenditure Data or Tears: With an Application to Educational Enrollments in States of India",
+          "authors": [
+            "Deon Filmer"
+          ],
+          "year": 1999,
+          "journal": "World Bank policy research working paper",
+          "citations": 721,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "b91bcf9f-6250-5bd8-8faa-874e4911dc2f",
+          "doi": "10.1017/phn20062005",
+          "title": "Comparison of the World Health Organization (WHO) Child Growth Standards and the National Center for Health Statistics/WHO international growth reference: implications for child health programmes",
+          "authors": [
+            "Mercedes de Onís",
+            "Adelheid W. Onyango",
+            "Elaine Borghi"
+          ],
+          "year": 2006,
+          "journal": "Public Health Nutrition",
+          "citations": 706,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "a84fa44d-e1e4-5362-b2d1-ba62c163d296",
+          "doi": "10.3945/ajcn.115.107896",
+          "title": "Maternal anemia and risk of adverse birth and health outcomes in low- and middle-income countries: systematic review and meta-analysis",
+          "authors": [
+            "Md Mizanur Rahman",
+            "Sarah Krull Abe",
+            "Md. Shafiur Rahman"
+          ],
+          "year": 2016,
+          "journal": "American Journal of Clinical Nutrition",
+          "citations": 683,
+          "accessType": "Unknown"
+        }
+      ]
+    },
+    {
+      "slug": "arsenic-groundwater-water-quality-bangladesh",
+      "name": "Arsenic & Safe Drinking Water",
+      "category": "Environmental Health",
+      "searchQuery": "arsenic groundwater",
+      "summary": "Hydrogeology, toxicology, remediation technologies, and population health impacts of groundwater arsenic contamination in Bangladesh.",
+      "totalPapers": 2896,
+      "papers2026": 128,
+      "openAccessPapers": 1600,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 122
+        },
+        {
+          "year": 2021,
+          "count": 113
+        },
+        {
+          "year": 2022,
+          "count": 106
+        },
+        {
+          "year": 2023,
+          "count": 98
+        },
+        {
+          "year": 2024,
+          "count": 118
+        },
+        {
+          "year": 2025,
+          "count": 143
+        },
+        {
+          "year": 2026,
+          "count": 128
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "96933c78-46e1-551f-992e-b3bcf51dd8f2",
+          "doi": null,
+          "title": "Contamination of drinking-water by arsenic in Bangladesh: a public health emergency.",
+          "authors": [
+            "A H Smith",
+            "Elena O. Lingas",
+            "Mizanur Rahman"
+          ],
+          "year": 2000,
+          "journal": "PubMed",
+          "citations": 1991,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "0cbff76c-11d8-5d09-a640-42cbf93238a0",
+          "doi": "10.1038/26387",
+          "title": "Arsenic poisoning of Bangladesh groundwater",
+          "authors": [
+            "Ross T. Nickson",
+            "J.M. McArthur",
+            "William Burgess"
+          ],
+          "year": 1998,
+          "journal": "Nature",
+          "citations": 1475,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "ef3cf404-3cbb-59ce-9370-bf98ee3347f4",
+          "doi": "10.1016/s0883-2927(99)00086-4",
+          "title": "Mechanism of arsenic release to groundwater, Bangladesh and West Bengal",
+          "authors": [
+            "Ross T. Nickson",
+            "J.M. McArthur",
+            "Peter Ravenscroft"
+          ],
+          "year": 2000,
+          "journal": "Applied Geochemistry",
+          "citations": 1349,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "05c483a5-152a-595d-80c1-796201e1b17d",
+          "doi": "10.1289/ehp.1205875",
+          "title": "The Broad Scope of Health Effects from Chronic Arsenic Exposure: Update on a Worldwide Public Health Problem",
+          "authors": [
+            "Marisa F. Naujokas",
+            "Beth Anderson",
+            "Habibul Ahsan"
+          ],
+          "year": 2013,
+          "journal": "Environmental Health Perspectives",
+          "citations": 1335,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "b414767e-d5ce-5ca9-b4b6-e8430e3c71a2",
+          "doi": null,
+          "title": "Arsenic in Drinking Water",
+          "authors": [
+            "B. Petruševski",
+            "Saroj Sharma",
+            "Kathleen Shordt"
+          ],
+          "year": 2009,
+          "journal": null,
+          "citations": 1268,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "8098c596-7828-5dc4-a140-4856172a8f40",
+          "doi": "10.1126/science.1076978",
+          "title": "Arsenic Mobility and Groundwater Extraction in Bangladesh",
+          "authors": [
+            "Charles F. Harvey",
+            "Christopher H. Swartz",
+            "A. B. M. Badruzzaman"
+          ],
+          "year": 2002,
+          "journal": "Science",
+          "citations": 1236,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "891d6b8d-9e65-5f18-be64-77daee0097ab",
+          "doi": "10.1289/ehp.8030",
+          "title": "Water Manganese Exposure and Children’s Intellectual Function in Araihazar, Bangladesh",
+          "authors": [
+            "Gail A. Wasserman",
+            "Xinhua Liu",
+            "Faruque Parvez"
+          ],
+          "year": 2005,
+          "journal": "Environmental Health Perspectives",
+          "citations": 1074,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "a8fbad7b-bea5-5aa8-8da4-4eb915f54831",
+          "doi": "10.1021/es0259842",
+          "title": "Arsenic Contamination of Bangladesh Paddy Field Soils:  Implications for Rice Contribution to Arsenic Consumption",
+          "authors": [
+            "Andrew A. Meharg",
+            "Md. Mazibur Rahman"
+          ],
+          "year": 2002,
+          "journal": "Environmental Science & Technology",
+          "citations": 1011,
+          "accessType": "Unknown"
+        }
+      ]
+    },
+    {
+      "slug": "one-health-zoonotic-diseases-bangladesh",
+      "name": "One Health & Zoonotic Diseases",
+      "category": "One Health & Veterinary Medicine",
+      "searchQuery": "One Health zoonotic",
+      "summary": "Human–animal–environment disease surveillance including Nipah virus, avian influenza, livestock biosecurity, and zoonotic spillover in Bangladesh.",
+      "totalPapers": 2648,
+      "papers2026": 504,
+      "openAccessPapers": 2204,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 173
+        },
+        {
+          "year": 2021,
+          "count": 170
+        },
+        {
+          "year": 2022,
+          "count": 174
+        },
+        {
+          "year": 2023,
+          "count": 243
+        },
+        {
+          "year": 2024,
+          "count": 218
+        },
+        {
+          "year": 2025,
+          "count": 380
+        },
+        {
+          "year": 2026,
+          "count": 504
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "90d7cd72-4c6d-5bdb-ab30-87723fd37f5e",
+          "doi": "10.1371/journal.ppat.1010537",
+          "title": "One Health: A new definition for a sustainable and healthy future",
+          "authors": [
+            "One Health High-Level Expert Panel (OHHLEP)",
+            "Wiku Adisasmito",
+            "Salama Almuhairi"
+          ],
+          "year": 2022,
+          "journal": "PLoS Pathogens",
+          "citations": 847,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "e2e3ee0e-a635-52b7-8a42-97e5f298c9e4",
+          "doi": "10.3390/microorganisms8091405",
+          "title": "Zoonotic Diseases: Etiology, Impact, and Control",
+          "authors": [
+            "Md. Tanvir Rahman",
+            "Md. Abdus Sobur",
+            "Md. Saiful Islam"
+          ],
+          "year": 2020,
+          "journal": "Microorganisms",
+          "citations": 826,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "abee16fe-3ca7-50a4-8d82-560e5bd3aed9",
+          "doi": "10.3201/eid1202.051247",
+          "title": "Nipah Virus-associated Encephalitis Outbreak, Siliguri, India",
+          "authors": [
+            "Mandeep Chadha",
+            "James A. Comer",
+            "Luis Lowe"
+          ],
+          "year": 2006,
+          "journal": "Emerging infectious diseases",
+          "citations": 623,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "98ee495e-b6db-5419-b341-087f3faa6ddd",
+          "doi": "10.3201/eid1012.040701",
+          "title": "Nipah Virus Encephalitis Reemergence, Bangladesh",
+          "authors": [
+            "Vincent Hsu",
+            "M. Jahangir Hossain",
+            "Umesh D. Parashar"
+          ],
+          "year": 2004,
+          "journal": "Emerging infectious diseases",
+          "citations": 604,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "1574d9a5-cf5a-5bb6-a67e-53f1cecea255",
+          "doi": "10.3201/eid1307.061128",
+          "title": "Person-to-Person Transmission of Nipah Virus in a Bangladeshi Community",
+          "authors": [
+            "Emily S. Gurley",
+            "Joel M. Montgomery",
+            "M. Jahangir Hossain"
+          ],
+          "year": 2007,
+          "journal": "Emerging infectious diseases",
+          "citations": 537,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "aacb7828-4f1f-5d71-83d6-8e0aad24d2a5",
+          "doi": "10.3201/eid1212.060732",
+          "title": "Foodborne Transmission of Nipah Virus, Bangladesh",
+          "authors": [
+            "Stephen P. Luby",
+            "Mahmudur Rahman",
+            "M. Jahangir Hossain"
+          ],
+          "year": 2006,
+          "journal": "Emerging infectious diseases",
+          "citations": 498,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "600df519-7cc6-57a8-a81a-af6f1033e813",
+          "doi": "10.1086/647951",
+          "title": "Transmission of Human Infection with Nipah Virus",
+          "authors": [
+            "Stephen P. Luby",
+            "Emily S. Gurley",
+            "M. Jahangir Hossain"
+          ],
+          "year": 2009,
+          "journal": "Clinical Infectious Diseases",
+          "citations": 427,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "949b5737-d969-5f96-94aa-8306c7abbbf5",
+          "doi": "10.1128/mbio.00598-13",
+          "title": "A Strategy To Estimate Unknown Viral Diversity in Mammals",
+          "authors": [
+            "Simon J. Anthony",
+            "Jonathan H. Epstein",
+            "Kris A. Murray"
+          ],
+          "year": 2013,
+          "journal": "mBio",
+          "citations": 424,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "rohingya-refugee-health-humanitarian-bangladesh",
+      "name": "Rohingya Health & Humanitarian Studies",
+      "category": "Global Health & Social Science",
+      "searchQuery": "Rohingya Cox's Bazar",
+      "summary": "Public health, infectious disease outbreak response, mental health, education, and environmental impacts in Cox's Bazar camps.",
+      "totalPapers": 2570,
+      "papers2026": 349,
+      "openAccessPapers": 1663,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 276
+        },
+        {
+          "year": 2021,
+          "count": 263
+        },
+        {
+          "year": 2022,
+          "count": 255
+        },
+        {
+          "year": 2023,
+          "count": 258
+        },
+        {
+          "year": 2024,
+          "count": 263
+        },
+        {
+          "year": 2025,
+          "count": 320
+        },
+        {
+          "year": 2026,
+          "count": 349
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "55c40865-a635-54a5-b407-a6c428344cb8",
+          "doi": "10.1177/1363461517705571",
+          "title": "Daily stressors, trauma exposure, and mental health among stateless Rohingya refugees in Bangladesh",
+          "authors": [
+            "Andrew Riley",
+            "Andrea Varner",
+            "Peter Ventevogel"
+          ],
+          "year": 2017,
+          "journal": "Transcultural Psychiatry",
+          "citations": 269,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "b5a03584-7952-5a89-a743-74d2c4a534a9",
+          "doi": "10.1080/15562948.2011.567149",
+          "title": "Rohingya Refugees to Bangladesh: Historical Exclusions and Contemporary Marginalization",
+          "authors": [
+            "AKM Ahsan Ullah"
+          ],
+          "year": 2011,
+          "journal": "Journal of Immigrant & Refugee Studies",
+          "citations": 236,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "30267671-3410-5181-881e-b6750bfb14b3",
+          "doi": "10.1001/jama.1993.03510050066029",
+          "title": "Refugees and Displaced Persons",
+          "authors": [
+            "Michael Toole"
+          ],
+          "year": 1993,
+          "journal": "JAMA",
+          "citations": 224,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "6d8af9f2-0f3a-5a70-ab46-f693bafa80b1",
+          "doi": "10.3390/ijerph14080942",
+          "title": "Trapped in Statelessness: Rohingya Refugees in Bangladesh",
+          "authors": [
+            "Abul Hasnat Milton",
+            "Md Mijanur Rahman",
+            "Sumaira Hussain"
+          ],
+          "year": 2017,
+          "journal": "International Journal of Environmental Research and Public Health",
+          "citations": 205,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "22f2ebfb-414e-57e3-8c76-73e90b897400",
+          "doi": "10.1017/s2045796019000192",
+          "title": "The culture, mental health and psychosocial wellbeing of Rohingya refugees: a systematic review",
+          "authors": [
+            "Alvin Kuowei Tay",
+            "Andrew Riley",
+            "Md. Rafiqul Islam"
+          ],
+          "year": 2019,
+          "journal": "Epidemiology and Psychiatric Sciences",
+          "citations": 188,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "6976e4f0-da8d-5f8b-9d7a-291f71c0dce0",
+          "doi": "10.3390/rs10050689",
+          "title": "Rohingya Refugee Crisis and Forest Cover Change in Teknaf, Bangladesh",
+          "authors": [
+            "Mohammad Mehedy Hassan",
+            "Audrey Culver Smith",
+            "Katherine Walker"
+          ],
+          "year": 2018,
+          "journal": "Remote Sensing",
+          "citations": 161,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "9c8fc7f7-e3f4-5f99-82ea-d086b475bdf3",
+          "doi": "10.1371/journal.pmed.1003144",
+          "title": "The potential impact of COVID-19 in refugee camps in Bangladesh and beyond:  A modeling study",
+          "authors": [
+            "Shaun Truelove",
+            "Orit Abrahim",
+            "Chiara Altare"
+          ],
+          "year": 2020,
+          "journal": "PLoS Medicine",
+          "citations": 156,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "c1e2d200-2d2b-5c8a-9a7f-6aaf213db17f",
+          "doi": "10.1080/13602004.2013.826453",
+          "title": "The Crisis of the Rohingya as a Muslim Minority in Myanmar and Bilateral Relations with Bangladesh",
+          "authors": [
+            "Syeda Naushin Parnini"
+          ],
+          "year": 2013,
+          "journal": "Journal of Muslim Minority Affairs",
+          "citations": 122,
+          "accessType": "Unknown"
+        }
+      ]
+    },
+    {
+      "slug": "dengue-vector-borne-diseases-bangladesh",
+      "name": "Dengue & Vector-Borne Diseases",
+      "category": "Infectious Diseases",
+      "searchQuery": "dengue",
+      "summary": "Epidemiological, clinical, entomological, and genomic studies of dengue outbreaks, Aedes vectors, and arboviral transmission in Bangladesh.",
+      "totalPapers": 2077,
+      "papers2026": 412,
+      "openAccessPapers": 1739,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 137
+        },
+        {
+          "year": 2021,
+          "count": 147
+        },
+        {
+          "year": 2022,
+          "count": 151
+        },
+        {
+          "year": 2023,
+          "count": 220
+        },
+        {
+          "year": 2024,
+          "count": 262
+        },
+        {
+          "year": 2025,
+          "count": 326
+        },
+        {
+          "year": 2026,
+          "count": 412
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "8e46a159-0297-59a1-b8d4-77767736fcbe",
+          "doi": "10.1016/s0140-6736(15)61340-x",
+          "title": "Global, regional, and national disability-adjusted life years (DALYs) for 306 diseases and injuries and healthy life expectancy (HALE) for 188 countries, 1990–2013: quantifying the epidemiological transition",
+          "authors": [
+            "Christopher J L Murray",
+            "Ryan M Barber",
+            "Kyle J Foreman"
+          ],
+          "year": 2015,
+          "journal": "The Lancet",
+          "citations": 2011,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "4e121100-a7e0-5409-a941-db1c75ddc15c",
+          "doi": "10.1038/nature03820",
+          "title": "Refractory periods and climate forcing in cholera dynamics",
+          "authors": [
+            "Katia Koelle",
+            "Xavier Rodó",
+            "Mercedes Pascual"
+          ],
+          "year": 2005,
+          "journal": "Nature",
+          "citations": 426,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "356e332b-15fa-5209-9760-f8dde204d5a4",
+          "doi": "10.1002/prp2.293",
+          "title": "Targeting endosomal acidification by chloroquine analogs as a promising strategy for the treatment of emerging viral diseases",
+          "authors": [
+            "Md. Abdul Alim Al‐Bari"
+          ],
+          "year": 2017,
+          "journal": "Pharmacology Research & Perspectives",
+          "citations": 392,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "d2ea21eb-02a2-525c-8758-8a4ad3d79c72",
+          "doi": "10.1016/j.heliyon.2020.e04063",
+          "title": "COVID-19 pandemic, socioeconomic crisis and human stress in resource-limited settings: A case from Bangladesh",
+          "authors": [
+            "Mashura Shammi",
+            "Md. Bodrud-Doza",
+            "Abu Reza Md. Towfiqul Islam"
+          ],
+          "year": 2020,
+          "journal": "Heliyon",
+          "citations": 326,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "3a68b4f1-ed54-59de-825e-231297abf683",
+          "doi": "10.3389/fpubh.2020.00341",
+          "title": "Psychosocial and Socio-Economic Crisis in Bangladesh Due to COVID-19 Pandemic: A Perception-Based Assessment",
+          "authors": [
+            "Md. Bodrud-Doza",
+            "Mashura Shammi",
+            "Laura Bahlman"
+          ],
+          "year": 2020,
+          "journal": "Frontiers in Public Health",
+          "citations": 290,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "32bb838f-d7f6-579d-b579-6666dc31e5f9",
+          "doi": "10.15764/eh.2015.01005",
+          "title": "Water Pollution and its Impact on the Human Health",
+          "authors": [
+            "Joshua Halder",
+            "Nazrul Islam"
+          ],
+          "year": 2015,
+          "journal": "Journal of Environment and Human",
+          "citations": 281,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "1c39ecb9-7fb9-5a08-b538-7fc63adb6a81",
+          "doi": "10.1002/rmv.2161",
+          "title": "Covid‐19 and dengue: Double punches for dengue‐endemic countries in Asia",
+          "authors": [
+            "Harapan Harapan",
+            "Mirza Ryan",
+            "Benediktus Yohan"
+          ],
+          "year": 2020,
+          "journal": "Reviews in Medical Virology",
+          "citations": 193,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "fd72d871-404a-5e53-9029-35392e8ef67d",
+          "doi": "10.3201/eid0807.010398",
+          "title": "First Outbreak of Dengue Hemorrhagic Fever, Bangladesh",
+          "authors": [
+            "Mahbubur Rahman",
+            "Khalilur Rahman",
+            "A. K. Siddque"
+          ],
+          "year": 2002,
+          "journal": "Emerging infectious diseases",
+          "citations": 191,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "garment-textile-industry-rmg-bangladesh",
+      "name": "Garment & Textile Industry (RMG)",
+      "category": "Economics & Industrial Engineering",
+      "searchQuery": "ready-made garment textile",
+      "summary": "Supply chain sustainability, occupational safety, textile dye wastewater treatment, and labor economics in Bangladesh's RMG sector.",
+      "totalPapers": 1969,
+      "papers2026": 253,
+      "openAccessPapers": 1248,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 140
+        },
+        {
+          "year": 2021,
+          "count": 117
+        },
+        {
+          "year": 2022,
+          "count": 145
+        },
+        {
+          "year": 2023,
+          "count": 155
+        },
+        {
+          "year": 2024,
+          "count": 158
+        },
+        {
+          "year": 2025,
+          "count": 196
+        },
+        {
+          "year": 2026,
+          "count": 253
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "dafb8dfc-18f3-5d74-9e73-479691b7bc79",
+          "doi": "10.1016/j.jece.2019.103248",
+          "title": "Photocatalytic activity improvement and application of UV-TiO2 photocatalysis in textile wastewater treatment: A review",
+          "authors": [
+            "Md. Rashid Al-Mamun",
+            "S.M. Abdul Kader",
+            "Md. Shahinoor Islam"
+          ],
+          "year": 2019,
+          "journal": "Journal of environmental chemical engineering",
+          "citations": 906,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "6674e0b3-4040-5971-b1e7-abf9dff38997",
+          "doi": "10.1556/1886.2019.00018",
+          "title": "Biodegradation of synthetic dyes of textile effluent by microorganisms: an environmentally and economically sustainable approach",
+          "authors": [
+            "Radia Jamee",
+            "Romana Siddique"
+          ],
+          "year": 2019,
+          "journal": "European Journal of Microbiology and Immunology",
+          "citations": 399,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "ee4fbfe5-e77c-5c9a-b797-9fd7f05989aa",
+          "doi": "10.1108/ijopm-10-2012-0467",
+          "title": "Social sustainability in developing country suppliers",
+          "authors": [
+            "Fahian Anisul Huq",
+            "Mark Stevenson",
+            "Marta Zorzini"
+          ],
+          "year": 2014,
+          "journal": "International Journal of Operations & Production Management",
+          "citations": 346,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "a64b1bc2-6e44-56d4-9e56-417c59af76d8",
+          "doi": "10.1016/j.jbusres.2021.07.056",
+          "title": "Supply chain recovery challenges in the wake of COVID-19 pandemic",
+          "authors": [
+            "Sanjoy Kumar Paul",
+            "Priyabrata Chowdhury",
+            "Md. Abdul Moktadir"
+          ],
+          "year": 2021,
+          "journal": "Journal of Business Research",
+          "citations": 304,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "98aeb76f-7319-5cea-a3ab-e0f20f444fee",
+          "doi": null,
+          "title": "Coalitions across borders : transnational protest and the neoliberal order",
+          "authors": [
+            "Joe Bandy",
+            "Jackie Smith"
+          ],
+          "year": 2004,
+          "journal": null,
+          "citations": 303,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "34420882-2a0c-5e74-bd8a-6854bb7f2bba",
+          "doi": "10.1016/j.envdev.2018.03.005",
+          "title": "Evaluation of present and future wastewater impacts of textile dyeing industries in Bangladesh",
+          "authors": [
+            "Laila Hossain",
+            "Sumit Kanti Sarker",
+            "Mohidus Samad Khan"
+          ],
+          "year": 2018,
+          "journal": "Environmental Development",
+          "citations": 285,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "617bb9a3-145b-5b2c-88d9-b8c825d58975",
+          "doi": "10.1016/j.eti.2022.102476",
+          "title": "Enhanced photodegradation of methyl orange dye under UV irradiation using MoO3 and Ag doped TiO2 photocatalysts",
+          "authors": [
+            "S.M. Abdul Kader",
+            "Md. Rashid Al-Mamun",
+            "Md. Burhan Kabir Suhan"
+          ],
+          "year": 2022,
+          "journal": "Environmental Technology & Innovation",
+          "citations": 227,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "f12cb919-7401-5d83-8e30-bdae3b93b1f3",
+          "doi": "10.1177/0018726718760150",
+          "title": "Contested compliance regimes in global production networks: Insights from the Bangladesh garment industry",
+          "authors": [
+            "Fahreen Alamgir",
+            "Subhabrata Bobby Banerjee"
+          ],
+          "year": 2018,
+          "journal": "Human Relations",
+          "citations": 212,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "air-pollution-urban-environment-bangladesh",
+      "name": "Air Pollution & Urban Environment",
+      "category": "Environmental Science",
+      "searchQuery": "air pollution PM2.5",
+      "summary": "Particulate matter (PM2.5) exposure, brick kiln emissions, urban heat islands, and air-quality modeling in Dhaka and major cities.",
+      "totalPapers": 1921,
+      "papers2026": 323,
+      "openAccessPapers": 1390,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 121
+        },
+        {
+          "year": 2021,
+          "count": 157
+        },
+        {
+          "year": 2022,
+          "count": 162
+        },
+        {
+          "year": 2023,
+          "count": 183
+        },
+        {
+          "year": 2024,
+          "count": 226
+        },
+        {
+          "year": 2025,
+          "count": 283
+        },
+        {
+          "year": 2026,
+          "count": 323
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "e9485d30-1cb5-5026-998d-4d3e7fe3ea83",
+          "doi": "10.1016/s0140-6736(16)31679-8",
+          "title": "Global, regional, and national comparative risk assessment of 79 behavioural, environmental and occupational, and metabolic risks or clusters of risks, 1990–2015: a systematic analysis for the Global Burden of Disease St",
+          "authors": [
+            "Mohammad H. Forouzanfar",
+            "Ashkan Afshin",
+            "Lily Alexander"
+          ],
+          "year": 2016,
+          "journal": "The Lancet",
+          "citations": 7788,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "c237c275-55c3-5c08-92cb-2d8697674c13",
+          "doi": "10.1016/j.envint.2014.10.005",
+          "title": "A review on the human health impact of airborne particulate matter",
+          "authors": [
+            "Ki‐Hyun Kim",
+            "Ehsanul Kabir",
+            "Shamin Kabir"
+          ],
+          "year": 2014,
+          "journal": "Environment International",
+          "citations": 2936,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "56708bbc-5185-567c-a5d7-7952cab794f3",
+          "doi": "10.1016/s0140-6736(19)32008-2",
+          "title": "Modifiable risk factors, cardiovascular disease, and mortality in 155 722 individuals from 21 high-income, middle-income, and low-income countries (PURE): a prospective cohort study",
+          "authors": [
+            "Salim Yusuf",
+            "Philip Joseph",
+            "Sumathy Rangarajan"
+          ],
+          "year": 2019,
+          "journal": "The Lancet",
+          "citations": 1949,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "0aa3f9f9-8db9-5154-b5a9-3c9aa7ad5ffd",
+          "doi": "10.2471/blt.07.048769",
+          "title": "Epidemiology and etiology of childhood pneumonia",
+          "authors": [
+            "Igor Rudan"
+          ],
+          "year": 2008,
+          "journal": "Bulletin of the World Health Organization",
+          "citations": 1385,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "b1e66483-4f39-52c3-a88e-76cc6ef002bf",
+          "doi": "10.1016/j.ijid.2021.02.107",
+          "title": "Global Tuberculosis Report 2020 – Reflections on the Global TB burden, treatment and prevention efforts",
+          "authors": [
+            "Jeremiah Chakaya",
+            "Mishal Khan",
+            "Francine Ntoumi"
+          ],
+          "year": 2021,
+          "journal": "International Journal of Infectious Diseases",
+          "citations": 1092,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "e7aca4c2-4cfe-59d0-b4eb-8648565f39a8",
+          "doi": "10.1016/j.envint.2013.05.007",
+          "title": "A review on human health perspective of air pollution with respect to allergies and asthma",
+          "authors": [
+            "Ki‐Hyun Kim",
+            "Shamin Ara Jahan",
+            "Ehsanul Kabir"
+          ],
+          "year": 2013,
+          "journal": "Environment International",
+          "citations": 366,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "81dbcfe6-79ca-5394-9e96-6ec8b0d14fd3",
+          "doi": "10.1016/s0140-6736(25)01637-x",
+          "title": "Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for th",
+          "authors": [
+            "Masayuki Teramoto",
+            "Kanyin Liane Ong",
+            "Damian Santomauro"
+          ],
+          "year": 2025,
+          "journal": "The Lancet",
+          "citations": 364,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "4089aeca-a3e0-5de8-ace3-8b3316b2aec3",
+          "doi": "10.1073/pnas.1115571109",
+          "title": "Low demand for nontraditional cookstove technologies",
+          "authors": [
+            "Ahmed Mushfiq Mobarak",
+            "Puneet Dwivedi",
+            "Rob Bailis"
+          ],
+          "year": 2012,
+          "journal": "Proceedings of the National Academy of Sciences",
+          "citations": 332,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "sundarbans-biodiversity-ecology-bangladesh",
+      "name": "Sundarbans & Mangrove Ecology",
+      "category": "Ecology & Conservation",
+      "searchQuery": "Sundarbans",
+      "summary": "Biodiversity conservation, mangrove carbon dynamics, Royal Bengal Tiger habitat, and coastal livelihoods in the Sundarbans.",
+      "totalPapers": 1683,
+      "papers2026": 250,
+      "openAccessPapers": 1013,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 88
+        },
+        {
+          "year": 2021,
+          "count": 142
+        },
+        {
+          "year": 2022,
+          "count": 109
+        },
+        {
+          "year": 2023,
+          "count": 97
+        },
+        {
+          "year": 2024,
+          "count": 115
+        },
+        {
+          "year": 2025,
+          "count": 131
+        },
+        {
+          "year": 2026,
+          "count": 250
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "d2b5d11b-1d8c-5b97-9bb8-22e29ba2d5b4",
+          "doi": "10.1016/j.ecss.2006.12.019",
+          "title": "Monitoring mangrove forest dynamics of the Sundarbans in Bangladesh and India using multi-temporal satellite data from 1973 to 2000",
+          "authors": [
+            "Chandra Giri",
+            "Bruce W. Pengra",
+            "Zhiliang Zhu"
+          ],
+          "year": 2007,
+          "journal": "Estuarine Coastal and Shelf Science",
+          "citations": 509,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "e1c495cc-221e-5224-ae66-1f4f466316e5",
+          "doi": null,
+          "title": "Development and Climate Change in Bangladesh. Focus on Coastal Flooding and the Sundarbans",
+          "authors": [
+            "Shardul Agrawala",
+            "Tomoko Ota",
+            "Ahsan Uddin Ahmed"
+          ],
+          "year": 2003,
+          "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+          "citations": 287,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "62c0ee58-8cf5-527a-a606-bcee7517ae4d",
+          "doi": "10.1007/s11273-014-9379-x",
+          "title": "Carbon stock in the Sundarbans mangrove forest: spatial variations in vegetation types and salinity zones",
+          "authors": [
+            "Md Mizanur Rahman",
+            "Md. Nabiul Islam Khan",
+            "Anwarul Hoque"
+          ],
+          "year": 2014,
+          "journal": "Wetlands Ecology and Management",
+          "citations": 211,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "da8a4a3d-c343-58e8-ae8e-1314b8c323a7",
+          "doi": "10.1016/0964-5691(93)90011-m",
+          "title": "Land from the sea: The mangrove afforestation program of Bangladesh",
+          "authors": [
+            "Peter Saenger",
+            "N. A. Siddiqi"
+          ],
+          "year": 1993,
+          "journal": "Ocean & Coastal Management",
+          "citations": 189,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "0a336eff-277c-5957-bae5-31ae04fca662",
+          "doi": "10.3390/d7030242",
+          "title": "Bangladesh Sundarbans: Present Status of the Environment and Biota",
+          "authors": [
+            "Abdul Aziz",
+            "A.C. Paul"
+          ],
+          "year": 2015,
+          "journal": "Diversity",
+          "citations": 186,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "06478479-7f70-514d-bf06-5d9a90232b29",
+          "doi": "10.1016/j.ecoser.2013.07.002",
+          "title": "Economic valuation of provisioning and cultural services of a protected mangrove ecosystem: A case study on Sundarbans Reserve Forest, Bangladesh",
+          "authors": [
+            "Md. Shams Uddin",
+            "Erik De Ruyter van Steveninck",
+            "Mishka Stuip"
+          ],
+          "year": 2013,
+          "journal": "Ecosystem Services",
+          "citations": 182,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "62aa9e83-18d5-55bb-9595-40f4af1221ab",
+          "doi": "10.1007/s11273-007-9063-5",
+          "title": "Vegetation dynamics in the Bangladesh Sundarbans mangroves: a review of forest inventories",
+          "authors": [
+            "Md Sayed Iftekhar",
+            "Peter Saenger"
+          ],
+          "year": 2007,
+          "journal": "Wetlands Ecology and Management",
+          "citations": 169,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "923b8c0d-0797-575f-a540-36ee8791ba8e",
+          "doi": "10.1186/1746-1448-6-1",
+          "title": "Culture independent molecular analysis of bacterial communities in the mangrove sediment of Sundarban, India",
+          "authors": [
+            "Abhrajyoti Ghosh",
+            "Nirmalya Dey",
+            "Amit Bera"
+          ],
+          "year": 2010,
+          "journal": "Saline Systems",
+          "citations": 168,
+          "accessType": "Open Access"
+        }
+      ]
+    },
+    {
+      "slug": "bangla-natural-language-processing",
+      "name": "Bangla NLP & Speech Technology",
+      "category": "Computer Science & AI",
+      "searchQuery": "Bengali NLP",
+      "summary": "Computational linguistics, Bangla speech recognition, optical character recognition, sentiment analysis, and low-resource LLM benchmarks.",
+      "totalPapers": 1525,
+      "papers2026": 345,
+      "openAccessPapers": 734,
+      "yearly": [
+        {
+          "year": 2020,
+          "count": 66
+        },
+        {
+          "year": 2021,
+          "count": 103
+        },
+        {
+          "year": 2022,
+          "count": 103
+        },
+        {
+          "year": 2023,
+          "count": 152
+        },
+        {
+          "year": 2024,
+          "count": 164
+        },
+        {
+          "year": 2025,
+          "count": 318
+        },
+        {
+          "year": 2026,
+          "count": 345
+        }
+      ],
+      "topPapers": [
+        {
+          "id": "f1eccd66-73f3-5ac6-b6cc-e35ac21d1cc6",
+          "doi": "10.3390/s22114157",
+          "title": "Transfer Learning for Sentiment Analysis Using BERT Based Supervised Fine-Tuning",
+          "authors": [
+            "Nusrat Jahan Prottasha",
+            "Abdullah As Sami",
+            "Md. Kowsher"
+          ],
+          "year": 2022,
+          "journal": "Sensors",
+          "citations": 231,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "d9a18c36-5236-5978-8e62-f793671d2475",
+          "doi": "10.1016/j.ipm.2023.103454",
+          "title": "Cyberbullying detection for low-resource languages and dialects: Review of the state of the art",
+          "authors": [
+            "Tanjim Mahmud",
+            "Michał Ptaszyński",
+            "Juuso Eronen"
+          ],
+          "year": 2023,
+          "journal": "Information Processing & Management",
+          "citations": 142,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "a49c1753-3277-5178-bc7f-8221d7dfdee9",
+          "doi": "10.1109/icbslp.2018.8554875",
+          "title": "Detecting Multilabel Sentiment and Emotions from Bangla YouTube Comments",
+          "authors": [
+            "Nafis Irtiza Tripto",
+            "Mohammed Eunus Ali"
+          ],
+          "year": 2018,
+          "journal": null,
+          "citations": 142,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "6475f908-b160-5531-b653-4aec7ed07bb8",
+          "doi": "10.1109/icbslp.2018.8554396",
+          "title": "A Deep Recurrent Neural Network with BiLSTM model for Sentiment Classification",
+          "authors": [
+            "Abdullah Aziz Sharfuddin",
+            "Md. Nafis Tihami",
+            "Md. Saiful Islam"
+          ],
+          "year": 2018,
+          "journal": null,
+          "citations": 140,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "7e15df17-3183-59e3-94e2-bea511f8ffa3",
+          "doi": "10.1109/iciev.2014.6850712",
+          "title": "Performing sentiment analysis in Bangla microblog posts",
+          "authors": [
+            "Shaika Chowdhury",
+            "Wasifa Chowdhury"
+          ],
+          "year": 2014,
+          "journal": null,
+          "citations": 131,
+          "accessType": "Unknown"
+        },
+        {
+          "id": "a42eeb0d-16d8-53bf-b189-e48332615c0d",
+          "doi": "10.1016/j.ijcce.2023.01.001",
+          "title": "Multi-class sentiment classification on Bengali social media comments using machine learning",
+          "authors": [
+            "Rezaul Haque",
+            "Naimul Islam",
+            "Mayisha Tasneem"
+          ],
+          "year": 2023,
+          "journal": "International Journal of Cognitive Computing in Engineering",
+          "citations": 107,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "c7e2b21f-3da5-5e38-9819-882ecfe3c9a2",
+          "doi": "10.1016/j.array.2021.100123",
+          "title": "Sentiment analysis on Bangla text using extended lexicon dictionary and deep learning algorithms",
+          "authors": [
+            "Nitish Ranjan Bhowmik",
+            "Mohammad Arifuzzaman",
+            "M. Rubaiyat Hossain Mondal"
+          ],
+          "year": 2022,
+          "journal": "Array",
+          "citations": 103,
+          "accessType": "Open Access"
+        },
+        {
+          "id": "274c7007-4b27-5f42-986c-2a93dedbcc4b",
+          "doi": "10.3390/data3020015",
+          "title": "Datasets for Aspect-Based Sentiment Analysis in Bangla and Its Baseline Evaluation",
+          "authors": [
+            "Md. Atikur Rahman",
+            "Emon Kumar Dey"
+          ],
+          "year": 2018,
+          "journal": "Data",
+          "citations": 100,
+          "accessType": "Open Access"
+        }
+      ]
+    }
+  ]
+}

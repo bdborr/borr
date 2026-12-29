@@ -1,0 +1,467 @@
+{
+  "asOf": "2026-12-29",
+  "totalCorpus": 470038,
+  "distinctYears": 178,
+  "pre1950": 668,
+  "future2027Plus": 21,
+  "epoch1970Count": 4523,
+  "fiveYearBins": [
+    {
+      "label": "1950–1954",
+      "start": 1950,
+      "end": 1954,
+      "count": 97,
+      "adjusted": 97,
+      "partial": false
+    },
+    {
+      "label": "1955–1959",
+      "start": 1955,
+      "end": 1959,
+      "count": 146,
+      "adjusted": 146,
+      "partial": false
+    },
+    {
+      "label": "1960–1964",
+      "start": 1960,
+      "end": 1964,
+      "count": 269,
+      "adjusted": 269,
+      "partial": false
+    },
+    {
+      "label": "1965–1969",
+      "start": 1965,
+      "end": 1969,
+      "count": 277,
+      "adjusted": 277,
+      "partial": false
+    },
+    {
+      "label": "1970–1974",
+      "start": 1970,
+      "end": 1974,
+      "count": 5304,
+      "adjusted": 781,
+      "partial": false
+    },
+    {
+      "label": "1975–1979",
+      "start": 1975,
+      "end": 1979,
+      "count": 1684,
+      "adjusted": 1684,
+      "partial": false
+    },
+    {
+      "label": "1980–1984",
+      "start": 1980,
+      "end": 1984,
+      "count": 2562,
+      "adjusted": 2562,
+      "partial": false
+    },
+    {
+      "label": "1985–1989",
+      "start": 1985,
+      "end": 1989,
+      "count": 3594,
+      "adjusted": 3594,
+      "partial": false
+    },
+    {
+      "label": "1990–1994",
+      "start": 1990,
+      "end": 1994,
+      "count": 5237,
+      "adjusted": 5237,
+      "partial": false
+    },
+    {
+      "label": "1995–1999",
+      "start": 1995,
+      "end": 1999,
+      "count": 7008,
+      "adjusted": 7008,
+      "partial": false
+    },
+    {
+      "label": "2000–2004",
+      "start": 2000,
+      "end": 2004,
+      "count": 11078,
+      "adjusted": 11078,
+      "partial": false
+    },
+    {
+      "label": "2005–2009",
+      "start": 2005,
+      "end": 2009,
+      "count": 21142,
+      "adjusted": 21142,
+      "partial": false
+    },
+    {
+      "label": "2010–2014",
+      "start": 2010,
+      "end": 2014,
+      "count": 49910,
+      "adjusted": 49910,
+      "partial": false
+    },
+    {
+      "label": "2015–2019",
+      "start": 2015,
+      "end": 2019,
+      "count": 87245,
+      "adjusted": 87245,
+      "partial": false
+    },
+    {
+      "label": "2020–2024",
+      "start": 2020,
+      "end": 2024,
+      "count": 164299,
+      "adjusted": 164299,
+      "partial": false
+    },
+    {
+      "label": "2025–2026*",
+      "start": 2025,
+      "end": 2026,
+      "count": 109497,
+      "adjusted": 109497,
+      "partial": true
+    }
+  ],
+  "post2020": [
+    {
+      "year": 2020,
+      "total": 27730,
+      "articles": 22151,
+      "oa": 18142,
+      "abstract": 24872
+    },
+    {
+      "year": 2021,
+      "total": 31092,
+      "articles": 24669,
+      "oa": 20290,
+      "abstract": 27326
+    },
+    {
+      "year": 2022,
+      "total": 31586,
+      "articles": 25352,
+      "oa": 22066,
+      "abstract": 27290
+    },
+    {
+      "year": 2023,
+      "total": 34548,
+      "articles": 26969,
+      "oa": 24669,
+      "abstract": 29511
+    },
+    {
+      "year": 2024,
+      "total": 39343,
+      "articles": 31083,
+      "oa": 26511,
+      "abstract": 32713
+    },
+    {
+      "year": 2025,
+      "total": 52336,
+      "articles": 41574,
+      "oa": 34414,
+      "abstract": 43003
+    },
+    {
+      "year": 2026,
+      "total": 57161,
+      "articles": 38180,
+      "oa": 44902,
+      "abstract": 45712
+    }
+  ],
+  "annual1971To2026": [
+    {
+      "year": 1971,
+      "total": 73
+    },
+    {
+      "year": 1972,
+      "total": 222
+    },
+    {
+      "year": 1973,
+      "total": 242
+    },
+    {
+      "year": 1974,
+      "total": 244
+    },
+    {
+      "year": 1975,
+      "total": 269
+    },
+    {
+      "year": 1976,
+      "total": 311
+    },
+    {
+      "year": 1977,
+      "total": 319
+    },
+    {
+      "year": 1978,
+      "total": 361
+    },
+    {
+      "year": 1979,
+      "total": 424
+    },
+    {
+      "year": 1980,
+      "total": 536
+    },
+    {
+      "year": 1981,
+      "total": 483
+    },
+    {
+      "year": 1982,
+      "total": 436
+    },
+    {
+      "year": 1983,
+      "total": 524
+    },
+    {
+      "year": 1984,
+      "total": 583
+    },
+    {
+      "year": 1985,
+      "total": 609
+    },
+    {
+      "year": 1986,
+      "total": 686
+    },
+    {
+      "year": 1987,
+      "total": 712
+    },
+    {
+      "year": 1988,
+      "total": 734
+    },
+    {
+      "year": 1989,
+      "total": 853
+    },
+    {
+      "year": 1990,
+      "total": 1014
+    },
+    {
+      "year": 1991,
+      "total": 973
+    },
+    {
+      "year": 1992,
+      "total": 990
+    },
+    {
+      "year": 1993,
+      "total": 1057
+    },
+    {
+      "year": 1994,
+      "total": 1203
+    },
+    {
+      "year": 1995,
+      "total": 1202
+    },
+    {
+      "year": 1996,
+      "total": 1315
+    },
+    {
+      "year": 1997,
+      "total": 1289
+    },
+    {
+      "year": 1998,
+      "total": 1548
+    },
+    {
+      "year": 1999,
+      "total": 1654
+    },
+    {
+      "year": 2000,
+      "total": 1993
+    },
+    {
+      "year": 2001,
+      "total": 1939
+    },
+    {
+      "year": 2002,
+      "total": 2120
+    },
+    {
+      "year": 2003,
+      "total": 2468
+    },
+    {
+      "year": 2004,
+      "total": 2558
+    },
+    {
+      "year": 2005,
+      "total": 3186
+    },
+    {
+      "year": 2006,
+      "total": 3548
+    },
+    {
+      "year": 2007,
+      "total": 4044
+    },
+    {
+      "year": 2008,
+      "total": 4774
+    },
+    {
+      "year": 2009,
+      "total": 5590
+    },
+    {
+      "year": 2010,
+      "total": 6335
+    },
+    {
+      "year": 2011,
+      "total": 7080
+    },
+    {
+      "year": 2012,
+      "total": 10084
+    },
+    {
+      "year": 2013,
+      "total": 12229
+    },
+    {
+      "year": 2014,
+      "total": 14182
+    },
+    {
+      "year": 2015,
+      "total": 14719
+    },
+    {
+      "year": 2016,
+      "total": 15354
+    },
+    {
+      "year": 2017,
+      "total": 16534
+    },
+    {
+      "year": 2018,
+      "total": 18973
+    },
+    {
+      "year": 2019,
+      "total": 21665
+    },
+    {
+      "year": 2020,
+      "total": 27730
+    },
+    {
+      "year": 2021,
+      "total": 31092
+    },
+    {
+      "year": 2022,
+      "total": 31586
+    },
+    {
+      "year": 2023,
+      "total": 34548
+    },
+    {
+      "year": 2024,
+      "total": 39343
+    },
+    {
+      "year": 2025,
+      "total": 52336
+    },
+    {
+      "year": 2026,
+      "total": 57161
+    }
+  ],
+  "typesAll": [
+    {
+      "type": "Journal Article",
+      "count": 376932
+    },
+    {
+      "type": "Other",
+      "count": 51800
+    },
+    {
+      "type": "Book Chapter",
+      "count": 23162
+    },
+    {
+      "type": "Review",
+      "count": 11695
+    },
+    {
+      "type": "Thesis",
+      "count": 5337
+    },
+    {
+      "type": "Preprint",
+      "count": 1112
+    }
+  ],
+  "types2026": [
+    {
+      "type": "Journal Article",
+      "count": 38180
+    },
+    {
+      "type": "Other",
+      "count": 15172
+    },
+    {
+      "type": "Book Chapter",
+      "count": 1926
+    },
+    {
+      "type": "Preprint",
+      "count": 1112
+    },
+    {
+      "type": "Review",
+      "count": 509
+    },
+    {
+      "type": "Thesis",
+      "count": 262
+    }
+  ]
+}

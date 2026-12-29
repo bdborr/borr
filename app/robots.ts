@@ -41,13 +41,13 @@ export default function robots(): MetadataRoute.Robots {
       // Disallow /search and /api/ to prevent crawler loops and unindexed DB queries.
       {
         userAgent: ["Googlebot", "Bingbot", "DuckDuckBot", "Applebot"],
-        allow: ["/", "/about", "/contact", "/submit", "/terms", "/policy", "/paper/"],
+        allow: ["/", "/stats", "/institutions", "/topics", "/about", "/contact", "/submit", "/terms", "/policy", "/paper/"],
         disallow: ["/search", "/api/", "/admin"],
       },
       // General crawlers fallback
       {
         userAgent: "*",
-        allow: ["/", "/about", "/contact", "/submit", "/terms", "/policy", "/paper/"],
+        allow: ["/", "/stats", "/institutions", "/topics", "/about", "/contact", "/submit", "/terms", "/policy", "/paper/"],
         disallow: ["/search", "/api/", "/admin"],
       },
     ],

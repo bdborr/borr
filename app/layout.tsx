@@ -22,14 +22,14 @@ export const metadata: Metadata = {
     template: "%s | BORR",
   },
   description:
-    "Research for a Better Bangladesh. The largest open-source repository of over 450,000 research papers by Bangladeshi authors, institutions, and about Bangladesh.",
+    "Research for a Better Bangladesh. The largest open-source repository of over 470,000 research papers by Bangladeshi authors, institutions, and about Bangladesh.",
   alternates: {
     canonical: "./",
   },
   openGraph: {
     title: "BORR — Bangladesh Open Research Repository",
     description:
-      "Research for a Better Bangladesh. Discover over 450,000 research papers by Bangladeshi authors, institutions, or about Bangladesh.",
+      "Research for a Better Bangladesh. Discover over 470,000 research papers by Bangladeshi authors, institutions, or about Bangladesh.",
     url: siteUrl,
     type: "website",
     locale: "en_US",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "BORR — Bangladesh Open Research Repository",
     description:
-      "Research for a Better Bangladesh. Discover over 450,000 research papers by Bangladeshi authors, institutions, or about Bangladesh.",
+      "Research for a Better Bangladesh. Discover over 470,000 research papers by Bangladeshi authors, institutions, or about Bangladesh.",
     images: ["/opengraph-image"],
   },
   robots: {
