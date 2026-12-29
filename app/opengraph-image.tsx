@@ -31,7 +31,7 @@ export default function OpenGraphImage() {
           Bangladesh Open Research Repository
         </div>
         <div style={{ fontSize: 26, marginTop: 28, color: "#9CA3AF" }}>
-          An open index of 440,000+ research papers — Research for a Better Bangladesh
+          An open index of 470,000+ research papers — Research for a Better Bangladesh
         </div>
       </div>
     ),

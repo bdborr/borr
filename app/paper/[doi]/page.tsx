@@ -4,6 +4,8 @@ import { getSiteUrl } from "@/lib/site-url";
 import { ExternalLink, ArrowLeft, Building, Calendar, BookOpen, Database, BarChart3 } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import BackToSearchLink from "@/components/BackToSearchLink";
 import ExpandableTextList from "@/components/ExpandableTextList";
 import AuthorList from "@/components/AuthorList";
 import AbstractSection from "@/components/AbstractSection";
@@ -11,11 +13,15 @@ import CiteButton from "@/components/CiteButton";
 import CopyDoiButton from "@/components/CopyDoiButton";
 import type { Metadata } from "next";
 
-// ISR instead of force-dynamic: paper pages are immutable enough to cache for a
-// day. force-dynamic emitted `no-store` and made every crawler hit re-query Turso;
-// with revalidate the page is served from the Full Route Cache / CDN (matches the
-// s-maxage=86400 header in vercel.json).
-export const revalidate = 86400;
+// True ISR (7 days): paper metadata is effectively immutable. Do NOT read
+// `searchParams` in this Server Component — accessing `searchParams` forces
+// dynamic rendering on every request and defeats Vercel's CDN/ISR cache.
+export const revalidate = 604800;
+export const dynamicParams = true;
+
+export async function generateStaticParams() {
+  return [];
+}
 
 export async function generateMetadata({
   params,
@@ -61,11 +67,20 @@ export async function generateMetadata({
       type: "article",
       publishedTime: paper.year ? `${paper.year}-01-01` : undefined,
       authors: paper.authors || undefined,
+      images: [
+        {
+          url: "/opengraph-image",
+          width: 1200,
+          height: 630,
+          alt: `${paperTitle} | BORR`,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: `${paperTitle} | BORR`,
       description,
+      images: ["/opengraph-image"],
     },
   };
 }
@@ -95,35 +110,17 @@ async function loadPaper(key: string): Promise<PaperPageRow | null> {
   return getLocalPaperByKey(key);
 }
 
-// The back param carries the search page's query string so "Back to Search"
-// restores the user's query, filters, and page. Re-serialize it so only safe
-// key/value pairs survive.
-function sanitizeBackQs(back: string | undefined): string {
-  if (!back) return "";
-  try {
-    return new URLSearchParams(back).toString();
-  } catch {
-    return "";
-  }
-}
-
 export default async function PaperPage({
   params,
-  searchParams,
 }: {
   params: Promise<{ doi: string }>;
-  searchParams: Promise<{ back?: string }>;
 }) {
   const resolvedParams = await params;
-  const resolvedSearchParams = await searchParams;
   const paper = await loadPaper(resolvedParams.doi);
 
   if (!paper) {
     notFound();
   }
-
-  const backQs = sanitizeBackQs(resolvedSearchParams.back);
-  const backHref = backQs ? `/search?${backQs}` : "/search";
 
   const safeUrl = safeExternalUrl(paper.url, paper.doi);
   const publisherUrl = safeUrl || (paper.doi ? `https://doi.org/${paper.doi}` : null);
@@ -170,9 +167,19 @@ export default async function PaperPage({
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: escapeJsonForHtml(jsonLd) }} />
 
-      <Link prefetch={false} href={backHref} className="inline-flex items-center text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 mb-8 transition-colors">
-        <ArrowLeft className="w-4 h-4 mr-2" /> Back to Search
-      </Link>
+      <Suspense
+        fallback={
+          <Link
+            prefetch={false}
+            href="/search"
+            className="inline-flex items-center text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 mb-8 transition-colors"
+          >
+            <ArrowLeft className="w-4 h-4 mr-2" /> Back to Search
+          </Link>
+        }
+      >
+        <BackToSearchLink />
+      </Suspense>
 
       <article className="bg-white dark:bg-gray-900 rounded-xl shadow-sm border border-gray-200 dark:border-gray-800 overflow-hidden">
         <div className="p-8">

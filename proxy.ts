@@ -1,10 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const ALLOWED_SEARCH_BOTS_RE = /(?:Googlebot|bingbot|DuckDuckBot|Slurp|Baiduspider|YandexBot|Twitterbot|facebookexternalhit|LinkedInBot|Chrome-Lighthouse|Lighthouse)/i;
-
-// Block aggressive AI scrapers, SEO tool crawlers, and raw script scrapers that waste DB quotas.
-// Legitimate search engines (Googlebot, Bingbot, etc.) and audit tools are explicitly allowed.
-const BLOCKED_UA_RE = /(?:GPTBot|ChatGPT-User|OAI-SearchBot|ClaudeBot|Claude-Web|anthropic-ai|CCBot|Bytespider|PerplexityBot|Amazonbot|Applebot-Extended|Google-Extended|cohere-ai|Diffbot|ImagesiftBot|Omgilibot|meta-externalagent|FacebookBot|DataForSeoBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|BLEXBot|PetalBot|python-requests|curl|wget|Go-http-client|Java\/|HttpClient|Scrapy)/i;
+// Block all automated bots/crawlers/scrapers on /search and /api (robots.txt
+// already disallows /search and /api for every bot including Googlebot/Bingbot).
+// Keeping /paper/* OUT of proxy.ts lets Vercel's CDN serve ISR-cached paper
+// pages directly at the edge with 0ms Fluid Active CPU.
+const BLOCKED_UA_RE = /(?:bot\b|crawler|spider|slurp|scraper|headless|puppeteer|playwright|selenium|phantomjs|GPTBot|ChatGPT-User|OAI-SearchBot|ClaudeBot|Claude-Web|anthropic-ai|CCBot|Bytespider|PerplexityBot|Amazonbot|Applebot|Google-Extended|Googlebot|bingbot|DuckDuckBot|Baiduspider|YandexBot|Twitterbot|facebookexternalhit|LinkedInBot|cohere-ai|Diffbot|ImagesiftBot|Omgilibot|meta-externalagent|FacebookBot|DataForSeoBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|BLEXBot|PetalBot|python-requests|curl|wget|Go-http-client|Java\/|HttpClient|Scrapy|axios\/|node-fetch|undici)/i;
 
 const buckets = new Map<string, { count: number; resetAt: number }>();
 const WINDOW_MS = 60_000;
@@ -17,12 +17,12 @@ function clientIp(request: NextRequest): string {
   );
 }
 
-function limitForPath(pathname: string, isSearchBot = false): number {
+function limitForPath(pathname: string): number {
   // BORR expects only a handful of real users. A low limit keeps even a
-  // browser-spoofing crawler far below Turso's free monthly read quota.
+  // browser-spoofing crawler far below Turso's free monthly read quota and
+  // Vercel's 4-hour Fluid Active CPU Hobby pool.
   if (pathname.startsWith("/search")) return 5;
-  if (pathname.startsWith("/paper")) return isSearchBot ? 120 : 20;
-  return 30;
+  return 20;
 }
 
 function isPrefetch(request: NextRequest): boolean {
@@ -80,12 +80,11 @@ export function proxy(request: NextRequest) {
     });
   }
 
-  const isSearchBot = Boolean(ua && ALLOWED_SEARCH_BOTS_RE.test(ua));
-
-  // Hard block known AI/scraper clients before they can invoke SSR/Turso.
-  // Legitimate search bots (Googlebot, Bingbot, etc.) and audit tools pass through.
-  if (!isSearchBot && (!ua || BLOCKED_UA_RE.test(ua))) {
-    return plain(403, "BORR blocks automated crawler traffic on database-backed routes.\n");
+  // Hard block all bots, crawlers, and script clients on /search and /api
+  // before they can invoke SSR or Turso. (/search and /api are Disallow in
+  // robots.txt for all user agents including Googlebot/Bingbot.)
+  if (!ua || BLOCKED_UA_RE.test(ua)) {
+    return plain(403, "BORR blocks automated crawler traffic on search and API routes.\n");
   }
 
   // Deep pagination is almost always crawler behavior and makes OFFSET queries expensive.
@@ -95,8 +94,8 @@ export function proxy(request: NextRequest) {
   }
 
   const ip = clientIp(request);
-  const key = `${ip}:${pathname.startsWith("/paper") ? "/paper" : pathname}`;
-  if (!isSearchBot && isRateLimited(key, limitForPath(pathname, isSearchBot))) {
+  const key = `${ip}:${pathname}`;
+  if (isRateLimited(key, limitForPath(pathname))) {
     return plain(429, "Too many requests. Please wait and try again.\n");
   }
 
@@ -107,6 +106,8 @@ export function proxy(request: NextRequest) {
   return response;
 }
 
+// Only intercept /search and /api — NEVER /paper/* so ISR-cached paper pages
+// are served directly from Vercel's CDN with zero Fluid Active CPU.
 export const config = {
-  matcher: ["/search/:path*", "/paper/:path*", "/api/:path*"],
+  matcher: ["/search/:path*", "/api/:path*"],
 };
